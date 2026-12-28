@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+
+{% set page_title = "Predict" %}
+{% set page_kicker = "PREDICTION / DEPARTURE DELAY" %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='predict.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="predict-layout">
+  <section class="predict-form-section" aria-labelledby="predict-form-title">
+    <div class="section-heading">
+      <p class="section-index">01 / FLIGHT DETAILS</p>
+      <h2 id="predict-form-title">Set up your departure</h2>
+    </div>
+    <form id="predict-form" class="predict-form">
+      <div class="route-fields">
+        <div class="field">
+          <label for="origin">FROM / AIRPORT</label>
+          <select id="origin" name="origin" required>
+            {% for code, name in airports %}
+            <option value="{{ code }}"{% if code == "ATL" %} selected{% endif %}>{{ name }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <button id="swap" class="swap-control" type="button" aria-label="Swap origin and destination">SWAP</button>
+        <div class="field">
+          <label for="destination">TO / AIRPORT</label>
+          <select id="destination" name="destination" required>
+            {% for code, name in airports %}
+            <option value="{{ code }}"{% if code == "LAX" %} selected{% endif %}>{{ name }}</option>
+            {% endfor %}
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="airline">AIRLINE</label>
+        <select id="airline" name="airline" required>
+          {% for code in airlines %}
+          <option value="{{ code }}">{{ r.get("airline_names", {}).get(code, code) }} / {{ code }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="date-fields">
+        <div class="field">
+          <label for="date">DEPARTURE DATE</label>
+          <input id="date" name="date" type="date" value="{{ now_date }}" required>
+        </div>
+        <div class="field">
+          <label for="time">LOCAL DEPARTURE TIME</label>
+          <input id="time" name="time" type="time" value="{{ now_time }}" required>
+        </div>
+      </div>
+      <p id="form-error" class="inline-error" role="alert"></p>
+      <button id="predict-btn" class="predict-submit" type="submit">
+        <span>RUN PREDICTION</span><span aria-hidden="true">-&gt;</span>
+      </button>
+      <p class="form-footnote">Schedule-only model trained on BTS records from {{ r.get("dataset_period", "unavailable") }} (up to {{ "{:,}".format(r.get("sample_per_month", 0)) }} flights per month). Historical comparison uses BTS records from {{ data_period }}. Live weather and traffic are display-only.</p>
+    </form>
+  </section>
+
+  <section class="prediction-output" aria-labelledby="prediction-output-title">
+    <div class="section-heading output-heading">
+      <p class="section-index">02 / MODEL OUTPUT</p>
+      <h2 id="prediction-output-title">Departure outlook</h2>
+    </div>
+    <div id="prediction-pending" class="output-empty">
+      <p class="empty-stamp">SKYCAST / PREDICT</p>
+      <p>Enter a route and schedule to calculate a delay probability.</p>
+    </div>
+    <section id="prediction-result" class="prediction-result" aria-live="polite" hidden>
+      <div class="probability-board">
+        <p class="board-label">PROBABILITY / DELAY 15+ MIN</p>
+        <div id="probability-flap" class="probability-flap" aria-label="No result yet">--%</div>
+        <div class="risk-line"><span id="risk-mark" class="risk-mark" aria-hidden="true"></span><strong id="risk-label">Risk unavailable</strong></div>
+        <p id="prediction-route" class="prediction-route"></p>
+      </div>
+      <p id="prediction-summary" class="prediction-summary"></p>
+      <p id="search-save-status" class="save-status" role="status" aria-live="polite"></p>
+    </section>
+    <section class="historical-panel" aria-live="polite">
+      <div class="historical-title">
+        <p class="section-index">HISTORICAL COMPARISON</p>
+        <span id="historical-period" class="period-label">{{ data_period|upper }}</span>
+      </div>
+      <h3>Route, airline and hour delay rate</h3>
+      <div id="historical-rate" class="historical-rate" aria-live="polite">
+        <span class="historical-value">--</span>
+        <span class="historical-caption">Select a flight to check matching historical records.</span>
+      </div>
+      <p id="historical-count" class="historical-count"></p>
+      <p class="historical-note">Observed rate for this route, airline and hour. Not a model explanation or a guarantee.</p>
+    </section>
+    <section id="weather-context" class="weather-context" hidden aria-live="polite">
+      <p class="section-index">LIVE ORIGIN WEATHER / DISPLAY ONLY</p>
+      <div id="weather-context-body"></div>
+      <p class="section-index traffic-heading">LIVE TRAFFIC CONTEXT</p>
+      <div id="traffic-context-body"></div>
+      <p>Weather and traffic are shown for context only; neither is used by the prediction model.</p>
+    </section>
+  </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='predict.js') }}" defer></script>
+{% endblock %}

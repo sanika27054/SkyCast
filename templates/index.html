@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% set page_title = "Overview" %}
+{% set page_kicker = "OPERATIONS / FLIGHT DELAY INTELLIGENCE" %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='overview.css') }}">
+{% endblock %}
+
+{% block page_actions %}
+<a class="action-link" href="{{ url_for('predict') }}">PREDICT A FLIGHT <span aria-hidden="true">-&gt;</span></a>
+{% endblock %}
+
+{% block content %}
+<section class="overview-lead">
+  <div>
+    <p class="lead-label">SKYCAST / DEPARTURE BOARD</p>
+    <h2>See the delay<br>before it happens.</h2>
+    <p>Flight history, airline performance and a delay outlook.</p>
+  </div>
+  <a class="lead-action" href="{{ url_for('predict') }}">OPEN PREDICT <span aria-hidden="true">-&gt;</span></a>
+</section>
+
+<section id="overview-status" class="data-status" role="status" aria-live="polite">
+  <span class="status-marker"></span><span>Loading flight data...</span>
+</section>
+<section id="overview-error" class="overview-error" hidden role="alert">
+  <p>Flight summary is unavailable.</p>
+  <button id="overview-retry" type="button">RETRY</button>
+</section>
+<section id="overview-data" hidden>
+  <p id="coverage-label" class="coverage-label"></p>
+  <div class="summary-metrics">
+    <div class="summary-metric"><span>DELAY RATE</span><strong id="delay-rate">--</strong><small>Flights delayed 15 minutes or more</small></div>
+    <div class="summary-metric"><span>FLIGHTS ANALYSED</span><strong id="flight-count">--</strong><small>Active records with a departure delay value</small></div>
+    <div class="summary-metric"><span>MODEL TRAINING SAMPLE</span><strong id="model-count">--</strong><small id="model-sample-detail">Historical model sample</small></div>
+  </div>
+
+  <div class="overview-grid">
+    <section class="board-section trend-section">
+      <div class="section-title">
+        <div><p class="section-index">01 / MONTHLY HISTORY</p><h2>Monthly delay rate</h2></div>
+        <span id="trend-period" class="period-label"></span>
+      </div>
+      <div class="chart-frame">
+        <p id="chart-state" class="chart-state">Loading chart...</p>
+        <canvas id="monthly-trend" role="img" aria-label="Monthly historical departure delay rates"></canvas>
+      </div>
+      <div id="monthly-table" class="monthly-table" aria-label="Monthly delay statistics"></div>
+    </section>
+
+    <section class="board-section airline-section">
+      <div class="section-title">
+        <div><p class="section-index">02 / CARRIER PERFORMANCE</p><h2>Delay-rate extremes</h2></div>
+        <span class="period-label">SAME DATA WINDOW</span>
+      </div>
+      <div id="airline-extremes" class="airline-extremes"></div>
+      <p class="disclaimer-line">Ranked by observed departure delay rate among records for each carrier. Flight counts are shown beside each rate.</p>
+    </section>
+  </div>
+  <p id="dataset-note" class="dataset-note"></p>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+<script src="{{ url_for('static', filename='overview.js') }}" defer></script>
+{% endblock %}

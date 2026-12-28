@@ -1,0 +1,2978 @@
+{
+  "ABE": {
+    "icao": "KABE",
+    "city": "Allentown/Bethlehem",
+    "name": "Lehigh Valley International Airport",
+    "lat": 40.651773,
+    "lon": -75.442797,
+    "timezone": "America/New_York"
+  },
+  "ABI": {
+    "icao": "KABI",
+    "city": "Abilene",
+    "name": "Abilene Regional Airport",
+    "lat": 32.4113006592,
+    "lon": -99.68190002440001,
+    "timezone": "America/Chicago"
+  },
+  "ABQ": {
+    "icao": "KABQ",
+    "city": "Albuquerque",
+    "name": "Albuquerque International Sunport",
+    "lat": 35.039976,
+    "lon": -106.608925,
+    "timezone": "America/Denver"
+  },
+  "ABR": {
+    "icao": "KABR",
+    "city": "Aberdeen",
+    "name": "Aberdeen Regional Airport",
+    "lat": 45.449100494384766,
+    "lon": -98.42179870605469,
+    "timezone": "America/Chicago"
+  },
+  "ABY": {
+    "icao": "KABY",
+    "city": "Albany",
+    "name": "Southwest Georgia Regional Airport",
+    "lat": 31.532946,
+    "lon": -84.196215,
+    "timezone": "America/New_York"
+  },
+  "ACK": {
+    "icao": "KACK",
+    "city": "Nantucket",
+    "name": "Nantucket Memorial Airport",
+    "lat": 41.25310135,
+    "lon": -70.06020355,
+    "timezone": "America/New_York"
+  },
+  "ACT": {
+    "icao": "KACT",
+    "city": "Waco",
+    "name": "Waco Regional Airport",
+    "lat": 31.611299514770508,
+    "lon": -97.23049926757812,
+    "timezone": "America/Chicago"
+  },
+  "ACV": {
+    "icao": "KACV",
+    "city": "Arcata/Eureka",
+    "name": "California Redwood Coast-Humboldt County Airport",
+    "lat": 40.978101,
+    "lon": -124.109,
+    "timezone": "America/Los_Angeles"
+  },
+  "ACY": {
+    "icao": "KACY",
+    "city": "Atlantic City",
+    "name": "Atlantic City International Airport",
+    "lat": 39.456201,
+    "lon": -74.577511,
+    "timezone": "America/New_York"
+  },
+  "AEX": {
+    "icao": "KAEX",
+    "city": "Alexandria",
+    "name": "Alexandria International Airport",
+    "lat": 31.325828,
+    "lon": -92.546702,
+    "timezone": "America/Chicago"
+  },
+  "AGS": {
+    "icao": "KAGS",
+    "city": "Augusta",
+    "name": "Augusta Regional At Bush Field",
+    "lat": 33.3699,
+    "lon": -81.9645,
+    "timezone": "America/New_York"
+  },
+  "ALB": {
+    "icao": "KALB",
+    "city": "Albany",
+    "name": "Albany International Airport",
+    "lat": 42.748299,
+    "lon": -73.801697,
+    "timezone": "America/New_York"
+  },
+  "ALO": {
+    "icao": "KALO",
+    "city": "Waterloo",
+    "name": "Waterloo Regional Airport",
+    "lat": 42.557098388671875,
+    "lon": -92.40029907226562,
+    "timezone": "America/Chicago"
+  },
+  "ALW": {
+    "icao": "KALW",
+    "city": "Walla Walla",
+    "name": "Walla Walla Regional Airport",
+    "lat": 46.09489822,
+    "lon": -118.288002,
+    "timezone": "America/Los_Angeles"
+  },
+  "AMA": {
+    "icao": "KAMA",
+    "city": "Amarillo",
+    "name": "Rick Husband Amarillo International Airport",
+    "lat": 35.217857,
+    "lon": -101.706444,
+    "timezone": "America/Chicago"
+  },
+  "APN": {
+    "icao": "KAPN",
+    "city": "Alpena",
+    "name": "Alpena County Regional Airport",
+    "lat": 45.0780983,
+    "lon": -83.56030273,
+    "timezone": "America/New_York"
+  },
+  "ART": {
+    "icao": "KART",
+    "city": "Watertown",
+    "name": "Watertown International Airport",
+    "lat": 43.991901,
+    "lon": -76.021698,
+    "timezone": "America/New_York"
+  },
+  "ASE": {
+    "icao": "KASE",
+    "city": "Aspen",
+    "name": "Aspen-Pitkin County Airport (Sardy Field)",
+    "lat": 39.223202,
+    "lon": -106.869003,
+    "timezone": "America/Denver"
+  },
+  "ATL": {
+    "icao": "KATL",
+    "city": "Atlanta",
+    "name": "Hartsfield Jackson Atlanta International Airport",
+    "lat": 33.6367,
+    "lon": -84.428101,
+    "timezone": "America/New_York"
+  },
+  "ATW": {
+    "icao": "KATW",
+    "city": "Appleton",
+    "name": "Appleton International Airport",
+    "lat": 44.258515,
+    "lon": -88.519,
+    "timezone": "America/Chicago"
+  },
+  "ATY": {
+    "icao": "KATY",
+    "city": "Watertown",
+    "name": "Watertown Regional Airport",
+    "lat": 44.91400146,
+    "lon": -97.15470123,
+    "timezone": "America/Chicago"
+  },
+  "AUS": {
+    "icao": "KAUS",
+    "city": "Austin",
+    "name": "Austin Bergstrom International Airport",
+    "lat": 30.197535,
+    "lon": -97.662015,
+    "timezone": "America/Chicago"
+  },
+  "AVL": {
+    "icao": "KAVL",
+    "city": "Asheville",
+    "name": "Asheville Regional Airport",
+    "lat": 35.435488,
+    "lon": -82.541853,
+    "timezone": "America/New_York"
+  },
+  "AVP": {
+    "icao": "KAVP",
+    "city": "Wilkes-Barre/Scranton",
+    "name": "Wilkes-Barre/Scranton International Airport",
+    "lat": 41.337064,
+    "lon": -75.724232,
+    "timezone": "America/New_York"
+  },
+  "AZO": {
+    "icao": "KAZO",
+    "city": "Kalamazoo",
+    "name": "Kalamazoo/Battle Creek International Airport",
+    "lat": 42.232105,
+    "lon": -85.549637,
+    "timezone": "America/New_York"
+  },
+  "BKG": {
+    "icao": "KBBG",
+    "city": "Branson",
+    "name": "Branson Airport",
+    "lat": 36.532082,
+    "lon": -93.200544,
+    "timezone": "America/Chicago"
+  },
+  "BDL": {
+    "icao": "KBDL",
+    "city": "Hartford",
+    "name": "Bradley International Airport",
+    "lat": 41.938555,
+    "lon": -72.688016,
+    "timezone": "America/New_York"
+  },
+  "BFF": {
+    "icao": "KBFF",
+    "city": "Scottsbluff",
+    "name": "Western Neb. Rgnl/William B. Heilig Airport",
+    "lat": 41.87400055,
+    "lon": -103.5960007,
+    "timezone": "America/Denver"
+  },
+  "BFL": {
+    "icao": "KBFL",
+    "city": "Bakersfield",
+    "name": "Meadows Field",
+    "lat": 35.433601,
+    "lon": -119.056999,
+    "timezone": "America/Los_Angeles"
+  },
+  "BGM": {
+    "icao": "KBGM",
+    "city": "Binghamton",
+    "name": "Greater Binghamton/Edwin A Link field",
+    "lat": 42.20869827,
+    "lon": -75.97979736,
+    "timezone": "America/New_York"
+  },
+  "BGR": {
+    "icao": "KBGR",
+    "city": "Bangor",
+    "name": "Bangor International Airport",
+    "lat": 44.806364,
+    "lon": -68.826668,
+    "timezone": "America/New_York"
+  },
+  "BHM": {
+    "icao": "KBHM",
+    "city": "Birmingham",
+    "name": "Birmingham-Shuttlesworth International Airport",
+    "lat": 33.562877,
+    "lon": -86.750712,
+    "timezone": "America/Chicago"
+  },
+  "BIL": {
+    "icao": "KBIL",
+    "city": "Billings",
+    "name": "Billings Logan International Airport",
+    "lat": 45.808932,
+    "lon": -108.541242,
+    "timezone": "America/Denver"
+  },
+  "BIS": {
+    "icao": "KBIS",
+    "city": "Bismarck",
+    "name": "Bismarck Municipal Airport",
+    "lat": 46.772734,
+    "lon": -100.746874,
+    "timezone": "America/Chicago"
+  },
+  "BLI": {
+    "icao": "KBLI",
+    "city": "Bellingham",
+    "name": "Bellingham International Airport",
+    "lat": 48.79280090332031,
+    "lon": -122.53800201416016,
+    "timezone": "America/Los_Angeles"
+  },
+  "BLV": {
+    "icao": "KBLV",
+    "city": "Belleville",
+    "name": "Scott AFB/Midamerica Airport",
+    "lat": 38.5452,
+    "lon": -89.835197,
+    "timezone": "America/Chicago"
+  },
+  "BMI": {
+    "icao": "KBMI",
+    "city": "Bloomington/Normal",
+    "name": "Central Illinois Regional Airport at Bloomington-Normal",
+    "lat": 40.4771,
+    "lon": -88.915901,
+    "timezone": "America/Chicago"
+  },
+  "BNA": {
+    "icao": "KBNA",
+    "city": "Nashville",
+    "name": "Nashville International Airport",
+    "lat": 36.1245,
+    "lon": -86.6782,
+    "timezone": "America/Chicago"
+  },
+  "BOI": {
+    "icao": "KBOI",
+    "city": "Boise",
+    "name": "Boise Air Terminal/Gowen Field",
+    "lat": 43.5644,
+    "lon": -116.223,
+    "timezone": "America/Boise"
+  },
+  "BOS": {
+    "icao": "KBOS",
+    "city": "Boston",
+    "name": "Boston Logan International Airport",
+    "lat": 42.36197,
+    "lon": -71.0079,
+    "timezone": "America/New_York"
+  },
+  "BPT": {
+    "icao": "KBPT",
+    "city": "Beaumont/Port Arthur",
+    "name": "Jack Brooks Regional Airport",
+    "lat": 29.9508,
+    "lon": -94.020699,
+    "timezone": "America/Chicago"
+  },
+  "BQK": {
+    "icao": "KBQK",
+    "city": "Brunswick",
+    "name": "Brunswick Golden Isles Airport",
+    "lat": 31.258801,
+    "lon": -81.466499,
+    "timezone": "America/New_York"
+  },
+  "BRD": {
+    "icao": "KBRD",
+    "city": "Brainerd",
+    "name": "Brainerd Lakes Regional Airport",
+    "lat": 46.402861,
+    "lon": -94.129727,
+    "timezone": "America/Chicago"
+  },
+  "BRO": {
+    "icao": "KBRO",
+    "city": "Brownsville",
+    "name": "Brownsville South Padre Island International Airport",
+    "lat": 25.907238,
+    "lon": -97.425235,
+    "timezone": "America/Chicago"
+  },
+  "BTM": {
+    "icao": "KBTM",
+    "city": "Butte",
+    "name": "Bert Mooney Airport",
+    "lat": 45.95479965209961,
+    "lon": -112.49700164794922,
+    "timezone": "America/Denver"
+  },
+  "BTR": {
+    "icao": "KBTR",
+    "city": "Baton Rouge",
+    "name": "Baton Rouge Metropolitan Airport",
+    "lat": 30.533199,
+    "lon": -91.149597,
+    "timezone": "America/Chicago"
+  },
+  "BTV": {
+    "icao": "KBTV",
+    "city": "Burlington",
+    "name": "Patrick Leahy Burlington International Airport",
+    "lat": 44.471901,
+    "lon": -73.153297,
+    "timezone": "America/New_York"
+  },
+  "BUF": {
+    "icao": "KBUF",
+    "city": "Buffalo",
+    "name": "Buffalo Niagara International Airport",
+    "lat": 42.940498,
+    "lon": -78.732201,
+    "timezone": "America/New_York"
+  },
+  "BUR": {
+    "icao": "KBUR",
+    "city": "Burbank",
+    "name": "Hollywood Burbank/Bob Hope Airport",
+    "lat": 34.202834,
+    "lon": -118.35805,
+    "timezone": "America/Los_Angeles"
+  },
+  "BWI": {
+    "icao": "KBWI",
+    "city": "Baltimore",
+    "name": "Baltimore/Washington International Thurgood Marshall Airport",
+    "lat": 39.1754,
+    "lon": -76.668297,
+    "timezone": "America/New_York"
+  },
+  "BZN": {
+    "icao": "KBZN",
+    "city": "Bozeman",
+    "name": "Bozeman Yellowstone International Airport",
+    "lat": 45.778853,
+    "lon": -111.153711,
+    "timezone": "America/Denver"
+  },
+  "CAE": {
+    "icao": "KCAE",
+    "city": "Columbia",
+    "name": "Columbia Metropolitan Airport",
+    "lat": 33.938172,
+    "lon": -81.123022,
+    "timezone": "America/New_York"
+  },
+  "CAK": {
+    "icao": "KCAK",
+    "city": "Akron",
+    "name": "Akron Canton Regional Airport",
+    "lat": 40.916099548339844,
+    "lon": -81.44219970703125,
+    "timezone": "America/New_York"
+  },
+  "CDC": {
+    "icao": "KCDC",
+    "city": "Cedar City",
+    "name": "Cedar City Regional Airport",
+    "lat": 37.70100021362305,
+    "lon": -113.0989990234375,
+    "timezone": "America/Denver"
+  },
+  "CGI": {
+    "icao": "KCGI",
+    "city": "Cape Girardeau",
+    "name": "Cape Girardeau Regional Airport",
+    "lat": 37.2253,
+    "lon": -89.570801,
+    "timezone": "America/Chicago"
+  },
+  "CHA": {
+    "icao": "KCHA",
+    "city": "Chattanooga",
+    "name": "Chattanooga Metropolitan Airport (Lovell Field)",
+    "lat": 35.035301,
+    "lon": -85.203796,
+    "timezone": "America/Chicago"
+  },
+  "CHO": {
+    "icao": "KCHO",
+    "city": "Charlottesville",
+    "name": "Charlottesville Albemarle Airport",
+    "lat": 38.13859939575195,
+    "lon": -78.4529037475586,
+    "timezone": "America/New_York"
+  },
+  "CHS": {
+    "icao": "KCHS",
+    "city": "Charleston",
+    "name": "Charleston International Airport",
+    "lat": 32.896159,
+    "lon": -80.038151,
+    "timezone": "America/New_York"
+  },
+  "CID": {
+    "icao": "KCID",
+    "city": "Cedar Rapids",
+    "name": "The Eastern Iowa Airport",
+    "lat": 41.884701,
+    "lon": -91.7108,
+    "timezone": "America/Chicago"
+  },
+  "CIU": {
+    "icao": "KCIU",
+    "city": "Kincheloe",
+    "name": "Chippewa County International Airport",
+    "lat": 46.242038,
+    "lon": -84.462082,
+    "timezone": "America/New_York"
+  },
+  "CKB": {
+    "icao": "KCKB",
+    "city": "Bridgeport",
+    "name": "North Central West Virginia Airport",
+    "lat": 39.2966,
+    "lon": -80.228104,
+    "timezone": "America/New_York"
+  },
+  "CLE": {
+    "icao": "KCLE",
+    "city": "Cleveland",
+    "name": "Cleveland Hopkins International Airport",
+    "lat": 41.411701,
+    "lon": -81.8498,
+    "timezone": "America/New_York"
+  },
+  "CLL": {
+    "icao": "KCLL",
+    "city": "College Station",
+    "name": "Easterwood Field",
+    "lat": 30.5886,
+    "lon": -96.3638,
+    "timezone": "America/Chicago"
+  },
+  "CLT": {
+    "icao": "KCLT",
+    "city": "Charlotte",
+    "name": "Charlotte Douglas International Airport",
+    "lat": 35.2140007019043,
+    "lon": -80.94309997558594,
+    "timezone": "America/New_York"
+  },
+  "CMH": {
+    "icao": "KCMH",
+    "city": "Columbus",
+    "name": "John Glenn Columbus International Airport",
+    "lat": 39.998001,
+    "lon": -82.891899,
+    "timezone": "America/New_York"
+  },
+  "CMI": {
+    "icao": "KCMI",
+    "city": "Savoy",
+    "name": "University of Illinois Willard Airport",
+    "lat": 40.039819,
+    "lon": -88.276249,
+    "timezone": "America/Chicago"
+  },
+  "CMX": {
+    "icao": "KCMX",
+    "city": "Hancock",
+    "name": "Houghton County Memorial Airport",
+    "lat": 47.168399810791016,
+    "lon": -88.48909759521484,
+    "timezone": "America/Chicago"
+  },
+  "CNY": {
+    "icao": "KCNY",
+    "city": "Moab",
+    "name": "Canyonlands Regional Airport",
+    "lat": 38.755001,
+    "lon": -109.754997,
+    "timezone": "America/Denver"
+  },
+  "COD": {
+    "icao": "KCOD",
+    "city": "Cody",
+    "name": "Yellowstone Regional Airport",
+    "lat": 44.520199,
+    "lon": -109.024002,
+    "timezone": "America/Denver"
+  },
+  "COS": {
+    "icao": "KCOS",
+    "city": "Colorado Springs",
+    "name": "Colorado Springs Airport",
+    "lat": 38.805801,
+    "lon": -104.700996,
+    "timezone": "America/Denver"
+  },
+  "COU": {
+    "icao": "KCOU",
+    "city": "Columbia",
+    "name": "Columbia Regional Airport",
+    "lat": 38.8181,
+    "lon": -92.219597,
+    "timezone": "America/Chicago"
+  },
+  "CPR": {
+    "icao": "KCPR",
+    "city": "Casper",
+    "name": "Casper-Natrona County International Airport",
+    "lat": 42.907381,
+    "lon": -106.461609,
+    "timezone": "America/Denver"
+  },
+  "CRP": {
+    "icao": "KCRP",
+    "city": "Corpus Christi",
+    "name": "Corpus Christi International Airport",
+    "lat": 27.770399,
+    "lon": -97.501198,
+    "timezone": "America/Chicago"
+  },
+  "CRW": {
+    "icao": "KCRW",
+    "city": "Charleston",
+    "name": "Yeager Airport",
+    "lat": 38.3731,
+    "lon": -81.593201,
+    "timezone": "America/New_York"
+  },
+  "CSG": {
+    "icao": "KCSG",
+    "city": "Columbus",
+    "name": "Columbus Airport",
+    "lat": 32.516415,
+    "lon": -84.939602,
+    "timezone": "America/New_York"
+  },
+  "CVG": {
+    "icao": "KCVG",
+    "city": "Cincinnati / Covington",
+    "name": "Cincinnati Northern Kentucky International Airport",
+    "lat": 39.048801,
+    "lon": -84.667801,
+    "timezone": "America/New_York"
+  },
+  "CWA": {
+    "icao": "KCWA",
+    "city": "Mosinee",
+    "name": "Central Wisconsin Airport",
+    "lat": 44.777448,
+    "lon": -89.670238,
+    "timezone": "America/Chicago"
+  },
+  "CYS": {
+    "icao": "KCYS",
+    "city": "Cheyenne",
+    "name": "Cheyenne Regional Jerry Olson Field",
+    "lat": 41.155701,
+    "lon": -104.811997,
+    "timezone": "America/Denver"
+  },
+  "DAB": {
+    "icao": "KDAB",
+    "city": "Daytona Beach",
+    "name": "Daytona Beach International Airport",
+    "lat": 29.18255,
+    "lon": -81.059464,
+    "timezone": "America/New_York"
+  },
+  "DAL": {
+    "icao": "KDAL",
+    "city": "Dallas",
+    "name": "Dallas Love Field",
+    "lat": 32.844776,
+    "lon": -96.847653,
+    "timezone": "America/Chicago"
+  },
+  "DAY": {
+    "icao": "KDAY",
+    "city": "Dayton",
+    "name": "James M. Cox Dayton International Airport",
+    "lat": 39.902401,
+    "lon": -84.219398,
+    "timezone": "America/New_York"
+  },
+  "DBQ": {
+    "icao": "KDBQ",
+    "city": "Dubuque",
+    "name": "Dubuque Regional Airport",
+    "lat": 42.402,
+    "lon": -90.709503,
+    "timezone": "America/Chicago"
+  },
+  "DCA": {
+    "icao": "KDCA",
+    "city": "Washington",
+    "name": "Ronald Reagan Washington National Airport",
+    "lat": 38.8521,
+    "lon": -77.037697,
+    "timezone": "America/New_York"
+  },
+  "DEN": {
+    "icao": "KDEN",
+    "city": "Denver",
+    "name": "Denver International Airport",
+    "lat": 39.860027,
+    "lon": -104.673792,
+    "timezone": "America/Denver"
+  },
+  "DFW": {
+    "icao": "KDFW",
+    "city": "Dallas-Fort Worth",
+    "name": "Dallas Fort Worth International Airport",
+    "lat": 32.896801,
+    "lon": -97.038002,
+    "timezone": "America/Chicago"
+  },
+  "DHN": {
+    "icao": "KDHN",
+    "city": "Dothan",
+    "name": "Dothan Regional Airport",
+    "lat": 31.321300506591797,
+    "lon": -85.44960021972656,
+    "timezone": "America/Chicago"
+  },
+  "DIK": {
+    "icao": "KDIK",
+    "city": "Dickinson",
+    "name": "Dickinson Theodore Roosevelt Regional Airport",
+    "lat": 46.797533,
+    "lon": -102.801905,
+    "timezone": "America/Denver"
+  },
+  "DLH": {
+    "icao": "KDLH",
+    "city": "Duluth",
+    "name": "Duluth International Airport",
+    "lat": 46.841873,
+    "lon": -92.198746,
+    "timezone": "America/Chicago"
+  },
+  "DRO": {
+    "icao": "KDRO",
+    "city": "Durango",
+    "name": "Durango La Plata County Airport",
+    "lat": 37.151501,
+    "lon": -107.753998,
+    "timezone": "America/Denver"
+  },
+  "DSM": {
+    "icao": "KDSM",
+    "city": "Des Moines",
+    "name": "Des Moines International Airport",
+    "lat": 41.534027,
+    "lon": -93.656719,
+    "timezone": "America/Chicago"
+  },
+  "DTW": {
+    "icao": "KDTW",
+    "city": "Detroit",
+    "name": "Detroit Metropolitan Wayne County Airport",
+    "lat": 42.21377,
+    "lon": -83.353786,
+    "timezone": "America/New_York"
+  },
+  "DVL": {
+    "icao": "KDVL",
+    "city": "Devils Lake",
+    "name": "Devils Lake Regional Airport",
+    "lat": 48.115454,
+    "lon": -98.908796,
+    "timezone": "America/Chicago"
+  },
+  "EAR": {
+    "icao": "KEAR",
+    "city": "Kearney",
+    "name": "Kearney Regional Airport",
+    "lat": 40.727001,
+    "lon": -99.006798,
+    "timezone": "America/Chicago"
+  },
+  "EAT": {
+    "icao": "KEAT",
+    "city": "Wenatchee",
+    "name": "Pangborn Memorial Airport",
+    "lat": 47.398899,
+    "lon": -120.207001,
+    "timezone": "America/Los_Angeles"
+  },
+  "EAU": {
+    "icao": "KEAU",
+    "city": "Eau Claire",
+    "name": "Chippewa Valley Regional Airport",
+    "lat": 44.86579895019531,
+    "lon": -91.48429870605469,
+    "timezone": "America/Chicago"
+  },
+  "ECP": {
+    "icao": "KECP",
+    "city": "Panama City Beach",
+    "name": "Northwest Florida Beaches International Airport",
+    "lat": 30.357106,
+    "lon": -85.795414,
+    "timezone": "America/Chicago"
+  },
+  "EGE": {
+    "icao": "KEGE",
+    "city": "Eagle",
+    "name": "Eagle County Regional Airport",
+    "lat": 39.64260101,
+    "lon": -106.9179993,
+    "timezone": "America/Denver"
+  },
+  "EKO": {
+    "icao": "KEKO",
+    "city": "Elko",
+    "name": "Elko Regional Airport",
+    "lat": 40.82490158081055,
+    "lon": -115.79199981689453,
+    "timezone": "America/Denver"
+  },
+  "ELM": {
+    "icao": "KELM",
+    "city": "Elmira/Corning",
+    "name": "Elmira Corning Regional Airport",
+    "lat": 42.1599006652832,
+    "lon": -76.8916015625,
+    "timezone": "America/New_York"
+  },
+  "ELP": {
+    "icao": "KELP",
+    "city": "El Paso",
+    "name": "El Paso International Airport",
+    "lat": 31.809908,
+    "lon": -106.375607,
+    "timezone": "America/Denver"
+  },
+  "ERI": {
+    "icao": "KERI",
+    "city": "Erie",
+    "name": "Erie International Tom Ridge Field",
+    "lat": 42.083127,
+    "lon": -80.173867,
+    "timezone": "America/New_York"
+  },
+  "ESC": {
+    "icao": "KESC",
+    "city": "Escanaba",
+    "name": "Delta County Airport",
+    "lat": 45.723199,
+    "lon": -87.088623,
+    "timezone": "America/Chicago"
+  },
+  "EUG": {
+    "icao": "KEUG",
+    "city": "Eugene",
+    "name": "Eugene Airport",
+    "lat": 44.124599,
+    "lon": -123.211998,
+    "timezone": "America/Los_Angeles"
+  },
+  "EVV": {
+    "icao": "KEVV",
+    "city": "Evansville",
+    "name": "Evansville Regional Airport",
+    "lat": 38.0369987488,
+    "lon": -87.5324020386,
+    "timezone": "America/Chicago"
+  },
+  "EWN": {
+    "icao": "KEWN",
+    "city": "New Bern",
+    "name": "Coastal Carolina Regional Airport",
+    "lat": 35.0730018616,
+    "lon": -77.04290008539999,
+    "timezone": "America/New_York"
+  },
+  "EWR": {
+    "icao": "KEWR",
+    "city": "Newark",
+    "name": "Newark Liberty International Airport",
+    "lat": 40.6894,
+    "lon": -74.170545,
+    "timezone": "America/New_York"
+  },
+  "EYW": {
+    "icao": "KEYW",
+    "city": "Key West",
+    "name": "Key West International Airport",
+    "lat": 24.556119,
+    "lon": -81.759579,
+    "timezone": "America/New_York"
+  },
+  "FAR": {
+    "icao": "KFAR",
+    "city": "Fargo",
+    "name": "Hector International Airport",
+    "lat": 46.9207,
+    "lon": -96.815804,
+    "timezone": "America/Chicago"
+  },
+  "FAT": {
+    "icao": "KFAT",
+    "city": "Fresno",
+    "name": "Fresno Yosemite International Airport",
+    "lat": 36.775767,
+    "lon": -119.718018,
+    "timezone": "America/Los_Angeles"
+  },
+  "FAY": {
+    "icao": "KFAY",
+    "city": "Fayetteville",
+    "name": "Fayetteville Regional Airport - Grannis Field",
+    "lat": 34.991199,
+    "lon": -78.880302,
+    "timezone": "America/New_York"
+  },
+  "FLG": {
+    "icao": "KFLG",
+    "city": "Flagstaff",
+    "name": "Flagstaff Pulliam Airport",
+    "lat": 35.139757,
+    "lon": -111.669826,
+    "timezone": "America/Phoenix"
+  },
+  "FLL": {
+    "icao": "KFLL",
+    "city": "Fort Lauderdale",
+    "name": "Fort Lauderdale Hollywood International Airport",
+    "lat": 26.072599,
+    "lon": -80.152702,
+    "timezone": "America/New_York"
+  },
+  "FLO": {
+    "icao": "KFLO",
+    "city": "Florence",
+    "name": "Florence Regional Airport",
+    "lat": 34.18539810180664,
+    "lon": -79.7238998413086,
+    "timezone": "America/New_York"
+  },
+  "FNT": {
+    "icao": "KFNT",
+    "city": "Flint",
+    "name": "Bishop International Airport",
+    "lat": 42.969294,
+    "lon": -83.743355,
+    "timezone": "America/New_York"
+  },
+  "FSD": {
+    "icao": "KFSD",
+    "city": "Sioux Falls",
+    "name": "Sioux Falls Regional Airport",
+    "lat": 43.585463,
+    "lon": -96.741152,
+    "timezone": "America/Chicago"
+  },
+  "FSM": {
+    "icao": "KFSM",
+    "city": "Fort Smith",
+    "name": "Fort Smith Regional Airport",
+    "lat": 35.336601,
+    "lon": -94.367401,
+    "timezone": "America/Chicago"
+  },
+  "FWA": {
+    "icao": "KFWA",
+    "city": "Fort Wayne",
+    "name": "Fort Wayne International Airport",
+    "lat": 40.978896,
+    "lon": -85.194465,
+    "timezone": "America/New_York"
+  },
+  "GCC": {
+    "icao": "KGCC",
+    "city": "Gillette",
+    "name": "Northeast Wyoming Regional Airport",
+    "lat": 44.3489,
+    "lon": -105.539001,
+    "timezone": "America/Denver"
+  },
+  "GCK": {
+    "icao": "KGCK",
+    "city": "Garden City",
+    "name": "Garden City Regional Airport",
+    "lat": 37.9275016785,
+    "lon": -100.723999023,
+    "timezone": "America/Chicago"
+  },
+  "GEG": {
+    "icao": "KGEG",
+    "city": "Spokane",
+    "name": "Spokane International Airport",
+    "lat": 47.6199,
+    "lon": -117.533997,
+    "timezone": "America/Los_Angeles"
+  },
+  "GFK": {
+    "icao": "KGFK",
+    "city": "Grand Forks",
+    "name": "Grand Forks International Airport",
+    "lat": 47.949299,
+    "lon": -97.176102,
+    "timezone": "America/Chicago"
+  },
+  "GGG": {
+    "icao": "KGGG",
+    "city": "Longview",
+    "name": "East Texas Regional Airport",
+    "lat": 32.38399887084961,
+    "lon": -94.71150207519531,
+    "timezone": "America/Chicago"
+  },
+  "GJT": {
+    "icao": "KGJT",
+    "city": "Grand Junction",
+    "name": "Grand Junction Regional Airport",
+    "lat": 39.126663,
+    "lon": -108.529387,
+    "timezone": "America/Denver"
+  },
+  "GNV": {
+    "icao": "KGNV",
+    "city": "Gainesville",
+    "name": "Gainesville Regional Airport",
+    "lat": 29.6900997162,
+    "lon": -82.2717971802,
+    "timezone": "America/New_York"
+  },
+  "FCA": {
+    "icao": "KGPI",
+    "city": "Kalispell",
+    "name": "Glacier Park International Airport",
+    "lat": 48.310501,
+    "lon": -114.255997,
+    "timezone": "America/Denver"
+  },
+  "GPT": {
+    "icao": "KGPT",
+    "city": "Gulfport",
+    "name": "Gulfport Biloxi International Airport",
+    "lat": 30.405582,
+    "lon": -89.069836,
+    "timezone": "America/Chicago"
+  },
+  "GRB": {
+    "icao": "KGRB",
+    "city": "Green Bay",
+    "name": "Austin Straubel International Airport",
+    "lat": 44.483459,
+    "lon": -88.130805,
+    "timezone": "America/Chicago"
+  },
+  "GRI": {
+    "icao": "KGRI",
+    "city": "Grand Island",
+    "name": "Central Nebraska Regional Airport",
+    "lat": 40.967498779296875,
+    "lon": -98.30960083007812,
+    "timezone": "America/Chicago"
+  },
+  "GRK": {
+    "icao": "KGRK",
+    "city": "Fort Cavazos",
+    "name": "Killeen Regional Airport / Robert Gray Army Airfield",
+    "lat": 31.0672,
+    "lon": -97.828903,
+    "timezone": "America/Chicago"
+  },
+  "GRR": {
+    "icao": "KGRR",
+    "city": "Grand Rapids",
+    "name": "Gerald R. Ford International Airport",
+    "lat": 42.880798,
+    "lon": -85.522797,
+    "timezone": "America/New_York"
+  },
+  "GSO": {
+    "icao": "KGSO",
+    "city": "Greensboro",
+    "name": "Piedmont Triad International Airport",
+    "lat": 36.09937,
+    "lon": -79.937262,
+    "timezone": "America/New_York"
+  },
+  "GSP": {
+    "icao": "KGSP",
+    "city": "Greenville/Greer/Spartanburg",
+    "name": "Greenville-Spartanburg International Airport",
+    "lat": 34.895699,
+    "lon": -82.218903,
+    "timezone": "America/New_York"
+  },
+  "GTF": {
+    "icao": "KGTF",
+    "city": "Great Falls",
+    "name": "Great Falls International Airport",
+    "lat": 47.481998,
+    "lon": -111.371002,
+    "timezone": "America/Denver"
+  },
+  "GTR": {
+    "icao": "KGTR",
+    "city": "Columbus/W Point/Starkville",
+    "name": "Golden Triangle Regional Airport",
+    "lat": 33.450298,
+    "lon": -88.5914,
+    "timezone": "America/Chicago"
+  },
+  "GUC": {
+    "icao": "KGUC",
+    "city": "Gunnison",
+    "name": "Gunnison Crested Butte Regional Airport",
+    "lat": 38.534672,
+    "lon": -106.934566,
+    "timezone": "America/Denver"
+  },
+  "HDN": {
+    "icao": "KHDN",
+    "city": "Hayden",
+    "name": "Yampa Valley Airport",
+    "lat": 40.481201,
+    "lon": -107.218002,
+    "timezone": "America/Denver"
+  },
+  "HGR": {
+    "icao": "KHGR",
+    "city": "Hagerstown",
+    "name": "Hagerstown Regional Richard A Henson Field",
+    "lat": 39.708771,
+    "lon": -77.728014,
+    "timezone": "America/New_York"
+  },
+  "HIB": {
+    "icao": "KHIB",
+    "city": "Hibbing",
+    "name": "Range Regional Airport",
+    "lat": 47.384831,
+    "lon": -92.836905,
+    "timezone": "America/Chicago"
+  },
+  "HLN": {
+    "icao": "KHLN",
+    "city": "Helena",
+    "name": "Helena Regional Airport",
+    "lat": 46.6068,
+    "lon": -111.983002,
+    "timezone": "America/Denver"
+  },
+  "HOB": {
+    "icao": "KHOB",
+    "city": "Hobbs",
+    "name": "Lea County Regional Airport",
+    "lat": 32.6875,
+    "lon": -103.217003,
+    "timezone": "America/Denver"
+  },
+  "HOU": {
+    "icao": "KHOU",
+    "city": "Houston",
+    "name": "William P. Hobby Airport",
+    "lat": 29.645336,
+    "lon": -95.276812,
+    "timezone": "America/Chicago"
+  },
+  "HPN": {
+    "icao": "KHPN",
+    "city": "White Plains",
+    "name": "Westchester County Airport",
+    "lat": 41.06700134277344,
+    "lon": -73.70760345458984,
+    "timezone": "America/New_York"
+  },
+  "HRL": {
+    "icao": "KHRL",
+    "city": "Harlingen",
+    "name": "Valley International Airport",
+    "lat": 26.228500366210938,
+    "lon": -97.65440368652344,
+    "timezone": "America/Chicago"
+  },
+  "HSV": {
+    "icao": "KHSV",
+    "city": "Huntsville",
+    "name": "Huntsville International Airport",
+    "lat": 34.636244,
+    "lon": -86.774378,
+    "timezone": "America/Chicago"
+  },
+  "HTS": {
+    "icao": "KHTS",
+    "city": "Huntington",
+    "name": "Tri-State Airport / Milton J. Ferguson Field",
+    "lat": 38.366699,
+    "lon": -82.557999,
+    "timezone": "America/New_York"
+  },
+  "HVN": {
+    "icao": "KHVN",
+    "city": "New Haven",
+    "name": "Tweed New Haven Airport",
+    "lat": 41.262869,
+    "lon": -72.887694,
+    "timezone": "America/New_York"
+  },
+  "HHH": {
+    "icao": "KHXD",
+    "city": "Hilton Head Island",
+    "name": "Hilton Head Airport",
+    "lat": 32.2244,
+    "lon": -80.697502,
+    "timezone": "America/New_York"
+  },
+  "HYA": {
+    "icao": "KHYA",
+    "city": "Hyannis",
+    "name": "Cape Cod Gateway Airport",
+    "lat": 41.6693,
+    "lon": -70.280403,
+    "timezone": "America/New_York"
+  },
+  "HYS": {
+    "icao": "KHYS",
+    "city": "Hays",
+    "name": "Hays Regional Airport",
+    "lat": 38.844521,
+    "lon": -99.273148,
+    "timezone": "America/Chicago"
+  },
+  "IAD": {
+    "icao": "KIAD",
+    "city": "Dulles",
+    "name": "Washington Dulles International Airport",
+    "lat": 38.9445,
+    "lon": -77.455803,
+    "timezone": "America/New_York"
+  },
+  "IAG": {
+    "icao": "KIAG",
+    "city": "Niagara Falls",
+    "name": "Niagara Falls International Airport",
+    "lat": 43.1073,
+    "lon": -78.946198,
+    "timezone": "America/New_York"
+  },
+  "IAH": {
+    "icao": "KIAH",
+    "city": "Houston",
+    "name": "George Bush Intercontinental Airport",
+    "lat": 29.9844,
+    "lon": -95.3414,
+    "timezone": "America/Chicago"
+  },
+  "ICT": {
+    "icao": "KICT",
+    "city": "Wichita",
+    "name": "Wichita Dwight D. Eisenhower National Airport",
+    "lat": 37.650314,
+    "lon": -97.428583,
+    "timezone": "America/Chicago"
+  },
+  "IDA": {
+    "icao": "KIDA",
+    "city": "Idaho Falls",
+    "name": "Idaho Falls Regional Airport",
+    "lat": 43.514599,
+    "lon": -112.070999,
+    "timezone": "America/Boise"
+  },
+  "ILM": {
+    "icao": "KILM",
+    "city": "Wilmington",
+    "name": "Wilmington International Airport",
+    "lat": 34.272345,
+    "lon": -77.905117,
+    "timezone": "America/New_York"
+  },
+  "IMT": {
+    "icao": "KIMT",
+    "city": "Kingsford",
+    "name": "Ford Airport",
+    "lat": 45.81911,
+    "lon": -88.114557,
+    "timezone": "America/Chicago"
+  },
+  "IND": {
+    "icao": "KIND",
+    "city": "Indianapolis",
+    "name": "Indianapolis International Airport",
+    "lat": 39.7173,
+    "lon": -86.294403,
+    "timezone": "America/New_York"
+  },
+  "INL": {
+    "icao": "KINL",
+    "city": "International Falls",
+    "name": "Falls International Airport",
+    "lat": 48.566200256347656,
+    "lon": -93.4030990600586,
+    "timezone": "America/Chicago"
+  },
+  "IPT": {
+    "icao": "KIPT",
+    "city": "Williamsport",
+    "name": "Williamsport Regional Airport",
+    "lat": 41.242126,
+    "lon": -76.92245,
+    "timezone": "America/New_York"
+  },
+  "ISP": {
+    "icao": "KISP",
+    "city": "Islip",
+    "name": "Long Island MacArthur Airport",
+    "lat": 40.796324,
+    "lon": -73.101703,
+    "timezone": "America/New_York"
+  },
+  "ITH": {
+    "icao": "KITH",
+    "city": "Ithaca",
+    "name": "Ithaca Tompkins Regional Airport",
+    "lat": 42.49100112915039,
+    "lon": -76.4583969116211,
+    "timezone": "America/New_York"
+  },
+  "AZA": {
+    "icao": "KIWA",
+    "city": "Mesa",
+    "name": "Mesa Gateway Airport",
+    "lat": 33.3078,
+    "lon": -111.654999,
+    "timezone": "America/Phoenix"
+  },
+  "JAC": {
+    "icao": "KJAC",
+    "city": "Jackson",
+    "name": "Jackson Hole Airport",
+    "lat": 43.6073,
+    "lon": -110.737999,
+    "timezone": "America/Denver"
+  },
+  "JAN": {
+    "icao": "KJAN",
+    "city": "Jackson",
+    "name": "Jackson-Medgar Wiley Evers International Airport",
+    "lat": 32.311199,
+    "lon": -90.075897,
+    "timezone": "America/Chicago"
+  },
+  "JAX": {
+    "icao": "KJAX",
+    "city": "Jacksonville",
+    "name": "Jacksonville International Airport",
+    "lat": 30.492469,
+    "lon": -81.687813,
+    "timezone": "America/New_York"
+  },
+  "JFK": {
+    "icao": "KJFK",
+    "city": "New York",
+    "name": "John F. Kennedy International Airport",
+    "lat": 40.639447,
+    "lon": -73.779317,
+    "timezone": "America/New_York"
+  },
+  "JLN": {
+    "icao": "KJLN",
+    "city": "Joplin",
+    "name": "Joplin Regional Airport",
+    "lat": 37.151798,
+    "lon": -94.498299,
+    "timezone": "America/Chicago"
+  },
+  "JMS": {
+    "icao": "KJMS",
+    "city": "Jamestown",
+    "name": "Jamestown Regional Airport",
+    "lat": 46.92969894,
+    "lon": -98.67819977,
+    "timezone": "America/Chicago"
+  },
+  "USA": {
+    "icao": "KJQF",
+    "city": "Concord",
+    "name": "Concord-Padgett Regional Airport",
+    "lat": 35.387798,
+    "lon": -80.709099,
+    "timezone": "America/New_York"
+  },
+  "LAN": {
+    "icao": "KLAN",
+    "city": "Lansing",
+    "name": "Capital Region International Airport",
+    "lat": 42.777582,
+    "lon": -84.585721,
+    "timezone": "America/New_York"
+  },
+  "LAR": {
+    "icao": "KLAR",
+    "city": "Laramie",
+    "name": "Laramie Regional Airport",
+    "lat": 41.31209945678711,
+    "lon": -105.67500305175781,
+    "timezone": "America/Denver"
+  },
+  "LAS": {
+    "icao": "KLAS",
+    "city": "Las Vegas",
+    "name": "Harry Reid International Airport",
+    "lat": 36.083361,
+    "lon": -115.151817,
+    "timezone": "America/Los_Angeles"
+  },
+  "LAW": {
+    "icao": "KLAW",
+    "city": "Lawton",
+    "name": "Lawton Fort Sill Regional Airport",
+    "lat": 34.567699,
+    "lon": -98.416603,
+    "timezone": "America/Chicago"
+  },
+  "LAX": {
+    "icao": "KLAX",
+    "city": "Los Angeles",
+    "name": "Los Angeles International Airport",
+    "lat": 33.942501,
+    "lon": -118.407997,
+    "timezone": "America/Los_Angeles"
+  },
+  "LBB": {
+    "icao": "KLBB",
+    "city": "Lubbock",
+    "name": "Lubbock Preston Smith International Airport",
+    "lat": 33.663601,
+    "lon": -101.822998,
+    "timezone": "America/Chicago"
+  },
+  "LBE": {
+    "icao": "KLBE",
+    "city": "Latrobe",
+    "name": "Arnold Palmer Regional Airport",
+    "lat": 40.275902,
+    "lon": -79.4048,
+    "timezone": "America/New_York"
+  },
+  "LBF": {
+    "icao": "KLBF",
+    "city": "North Platte",
+    "name": "North Platte Regional Airport Lee Bird Field",
+    "lat": 41.12620163,
+    "lon": -100.6839981,
+    "timezone": "America/Chicago"
+  },
+  "LBL": {
+    "icao": "KLBL",
+    "city": "Liberal",
+    "name": "Liberal Mid-America Regional Airport",
+    "lat": 37.0442009,
+    "lon": -100.9599991,
+    "timezone": "America/Chicago"
+  },
+  "LCH": {
+    "icao": "KLCH",
+    "city": "Lake Charles",
+    "name": "Lake Charles Regional Airport",
+    "lat": 30.126100540161133,
+    "lon": -93.22329711914062,
+    "timezone": "America/Chicago"
+  },
+  "LCK": {
+    "icao": "KLCK",
+    "city": "Columbus",
+    "name": "Rickenbacker International Airport",
+    "lat": 39.813801,
+    "lon": -82.927803,
+    "timezone": "America/New_York"
+  },
+  "LEX": {
+    "icao": "KLEX",
+    "city": "Lexington",
+    "name": "Blue Grass Airport",
+    "lat": 38.035066,
+    "lon": -84.606738,
+    "timezone": "America/New_York"
+  },
+  "LFT": {
+    "icao": "KLFT",
+    "city": "Lafayette",
+    "name": "Lafayette Regional Airport",
+    "lat": 30.205299,
+    "lon": -91.987602,
+    "timezone": "America/Chicago"
+  },
+  "LGA": {
+    "icao": "KLGA",
+    "city": "New York",
+    "name": "LaGuardia Airport",
+    "lat": 40.777199,
+    "lon": -73.872597,
+    "timezone": "America/New_York"
+  },
+  "LGB": {
+    "icao": "KLGB",
+    "city": "Long Beach",
+    "name": "Long Beach International Airport",
+    "lat": 33.816523,
+    "lon": -118.149891,
+    "timezone": "America/Los_Angeles"
+  },
+  "LIT": {
+    "icao": "KLIT",
+    "city": "Little Rock",
+    "name": "Bill & Hillary Clinton National Airport/Adams Field",
+    "lat": 34.729222,
+    "lon": -92.223591,
+    "timezone": "America/Chicago"
+  },
+  "LNK": {
+    "icao": "KLNK",
+    "city": "Lincoln",
+    "name": "Lincoln Airport",
+    "lat": 40.844882,
+    "lon": -96.76178,
+    "timezone": "America/Chicago"
+  },
+  "LRD": {
+    "icao": "KLRD",
+    "city": "Laredo",
+    "name": "Laredo International Airport",
+    "lat": 27.5438,
+    "lon": -99.461601,
+    "timezone": "America/Chicago"
+  },
+  "LSE": {
+    "icao": "KLSE",
+    "city": "La Crosse",
+    "name": "La Crosse Regional Airport",
+    "lat": 43.879002,
+    "lon": -91.256699,
+    "timezone": "America/Chicago"
+  },
+  "LWB": {
+    "icao": "KLWB",
+    "city": "Lewisburg",
+    "name": "Greenbrier Valley Airport",
+    "lat": 37.857914,
+    "lon": -80.400438,
+    "timezone": "America/New_York"
+  },
+  "LWS": {
+    "icao": "KLWS",
+    "city": "Lewiston",
+    "name": "Lewiston Nez Perce County Airport",
+    "lat": 46.3745002746582,
+    "lon": -117.01499938964844,
+    "timezone": "America/Los_Angeles"
+  },
+  "LYH": {
+    "icao": "KLYH",
+    "city": "Lynchburg",
+    "name": "Lynchburg Regional Airport - Preston Glenn Field",
+    "lat": 37.326698,
+    "lon": -79.200401,
+    "timezone": "America/New_York"
+  },
+  "MAF": {
+    "icao": "KMAF",
+    "city": "Midland",
+    "name": "Midland International Air and Space Port",
+    "lat": 31.942499,
+    "lon": -102.202003,
+    "timezone": "America/Chicago"
+  },
+  "MBS": {
+    "icao": "KMBS",
+    "city": "Freeland",
+    "name": "MBS International Airport",
+    "lat": 43.533181,
+    "lon": -84.083104,
+    "timezone": "America/New_York"
+  },
+  "MCI": {
+    "icao": "KMCI",
+    "city": "Kansas City",
+    "name": "Kansas City International Airport",
+    "lat": 39.301699,
+    "lon": -94.713893,
+    "timezone": "America/Chicago"
+  },
+  "MCO": {
+    "icao": "KMCO",
+    "city": "Orlando",
+    "name": "Orlando International Airport",
+    "lat": 28.429399490356445,
+    "lon": -81.30899810791016,
+    "timezone": "America/New_York"
+  },
+  "MDT": {
+    "icao": "KMDT",
+    "city": "Harrisburg",
+    "name": "Harrisburg International Airport",
+    "lat": 40.192838,
+    "lon": -76.762333,
+    "timezone": "America/New_York"
+  },
+  "MDW": {
+    "icao": "KMDW",
+    "city": "Chicago",
+    "name": "Chicago Midway International Airport",
+    "lat": 41.785999,
+    "lon": -87.752403,
+    "timezone": "America/Chicago"
+  },
+  "MEI": {
+    "icao": "KMEI",
+    "city": "Meridian",
+    "name": "Key Field / Meridian Regional Airport",
+    "lat": 32.3326,
+    "lon": -88.7519,
+    "timezone": "America/Chicago"
+  },
+  "MEM": {
+    "icao": "KMEM",
+    "city": "Memphis",
+    "name": "Frederick W. Smith International Airport",
+    "lat": 35.043845,
+    "lon": -89.97634,
+    "timezone": "America/Chicago"
+  },
+  "MFE": {
+    "icao": "KMFE",
+    "city": "McAllen",
+    "name": "McAllen Miller International Airport",
+    "lat": 26.176141,
+    "lon": -98.237965,
+    "timezone": "America/Chicago"
+  },
+  "MFR": {
+    "icao": "KMFR",
+    "city": "Medford",
+    "name": "Rogue Valley International-Medford Airport",
+    "lat": 42.374199,
+    "lon": -122.873001,
+    "timezone": "America/Los_Angeles"
+  },
+  "MGM": {
+    "icao": "KMGM",
+    "city": "Montgomery",
+    "name": "Montgomery Regional (Dannelly Field) Airport",
+    "lat": 32.300598,
+    "lon": -86.393997,
+    "timezone": "America/Chicago"
+  },
+  "MHK": {
+    "icao": "KMHK",
+    "city": "Manhattan",
+    "name": "Manhattan Regional Airport",
+    "lat": 39.14099884033203,
+    "lon": -96.6707992553711,
+    "timezone": "America/Chicago"
+  },
+  "MHT": {
+    "icao": "KMHT",
+    "city": "Manchester",
+    "name": "Manchester-Boston Regional Airport",
+    "lat": 42.932598,
+    "lon": -71.435699,
+    "timezone": "America/New_York"
+  },
+  "MIA": {
+    "icao": "KMIA",
+    "city": "Miami",
+    "name": "Miami International Airport",
+    "lat": 25.796011,
+    "lon": -80.289751,
+    "timezone": "America/New_York"
+  },
+  "MKE": {
+    "icao": "KMKE",
+    "city": "Milwaukee",
+    "name": "General Mitchell International Airport",
+    "lat": 42.947201,
+    "lon": -87.896599,
+    "timezone": "America/Chicago"
+  },
+  "MKG": {
+    "icao": "KMKG",
+    "city": "Muskegon",
+    "name": "Muskegon County Airport",
+    "lat": 43.169498,
+    "lon": -86.238197,
+    "timezone": "America/New_York"
+  },
+  "MLB": {
+    "icao": "KMLB",
+    "city": "Melbourne",
+    "name": "Melbourne Orlando International Airport",
+    "lat": 28.102009,
+    "lon": -80.641088,
+    "timezone": "America/New_York"
+  },
+  "MLI": {
+    "icao": "KMLI",
+    "city": "Moline",
+    "name": "Quad City International Airport",
+    "lat": 41.448502,
+    "lon": -90.5075,
+    "timezone": "America/Chicago"
+  },
+  "MLU": {
+    "icao": "KMLU",
+    "city": "Monroe",
+    "name": "Monroe Regional Airport",
+    "lat": 32.510899,
+    "lon": -92.037697,
+    "timezone": "America/Chicago"
+  },
+  "MMH": {
+    "icao": "KMMH",
+    "city": "Mammoth Lakes",
+    "name": "Mammoth Yosemite Airport",
+    "lat": 37.625381,
+    "lon": -118.84306,
+    "timezone": "America/Los_Angeles"
+  },
+  "MOB": {
+    "icao": "KMOB",
+    "city": "Mobile",
+    "name": "Mobile Regional Airport",
+    "lat": 30.6912,
+    "lon": -88.242798,
+    "timezone": "America/Chicago"
+  },
+  "MOT": {
+    "icao": "KMOT",
+    "city": "Minot",
+    "name": "Minot International Airport",
+    "lat": 48.25801,
+    "lon": -101.279123,
+    "timezone": "America/Chicago"
+  },
+  "MRY": {
+    "icao": "KMRY",
+    "city": "Monterey",
+    "name": "Monterey Regional Airport",
+    "lat": 36.586777,
+    "lon": -121.844183,
+    "timezone": "America/Los_Angeles"
+  },
+  "MSN": {
+    "icao": "KMSN",
+    "city": "Madison",
+    "name": "Dane County Regional Truax Field",
+    "lat": 43.1399,
+    "lon": -89.337502,
+    "timezone": "America/Chicago"
+  },
+  "MSO": {
+    "icao": "KMSO",
+    "city": "Missoula",
+    "name": "Missoula Montana Airport",
+    "lat": 46.915816,
+    "lon": -114.091107,
+    "timezone": "America/Denver"
+  },
+  "MSP": {
+    "icao": "KMSP",
+    "city": "Minneapolis",
+    "name": "Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field",
+    "lat": 44.880081,
+    "lon": -93.221741,
+    "timezone": "America/Chicago"
+  },
+  "MSY": {
+    "icao": "KMSY",
+    "city": "New Orleans",
+    "name": "Louis Armstrong New Orleans International Airport",
+    "lat": 29.993401,
+    "lon": -90.264673,
+    "timezone": "America/Chicago"
+  },
+  "MTJ": {
+    "icao": "KMTJ",
+    "city": "Montrose",
+    "name": "Montrose Regional Airport",
+    "lat": 38.5098,
+    "lon": -107.893997,
+    "timezone": "America/Denver"
+  },
+  "MVY": {
+    "icao": "KMVY",
+    "city": "Martha's Vineyard",
+    "name": "Martha's Vineyard Airport",
+    "lat": 41.3931007385,
+    "lon": -70.6143035889,
+    "timezone": "America/New_York"
+  },
+  "MYR": {
+    "icao": "KMYR",
+    "city": "Myrtle Beach",
+    "name": "Myrtle Beach International Airport",
+    "lat": 33.679699,
+    "lon": -78.928299,
+    "timezone": "America/New_York"
+  },
+  "YUM": {
+    "icao": "KNYL",
+    "city": "Yuma",
+    "name": "Yuma International Airport / Marine Corps Air Station Yuma",
+    "lat": 32.650938,
+    "lon": -114.609375,
+    "timezone": "America/Phoenix"
+  },
+  "OAJ": {
+    "icao": "KOAJ",
+    "city": "Richlands",
+    "name": "Albert J Ellis Airport",
+    "lat": 34.829201,
+    "lon": -77.612099,
+    "timezone": "America/New_York"
+  },
+  "OAK": {
+    "icao": "KOAK",
+    "city": "Oakland",
+    "name": "Oakland San Francisco Bay Airport",
+    "lat": 37.720085,
+    "lon": -122.221184,
+    "timezone": "America/Los_Angeles"
+  },
+  "OGD": {
+    "icao": "KOGD",
+    "city": "Ogden",
+    "name": "Ogden Hinckley Airport",
+    "lat": 41.195899963379,
+    "lon": -112.0120010376,
+    "timezone": "America/Denver"
+  },
+  "OGS": {
+    "icao": "KOGS",
+    "city": "Ogdensburg",
+    "name": "Ogdensburg International Airport",
+    "lat": 44.6819,
+    "lon": -75.4655,
+    "timezone": "America/New_York"
+  },
+  "OKC": {
+    "icao": "KOKC",
+    "city": "Oklahoma City",
+    "name": "OKC Will Rogers World Airport",
+    "lat": 35.393388,
+    "lon": -97.598248,
+    "timezone": "America/Chicago"
+  },
+  "OMA": {
+    "icao": "KOMA",
+    "city": "Omaha",
+    "name": "Eppley Airfield",
+    "lat": 41.3032,
+    "lon": -95.894096,
+    "timezone": "America/Chicago"
+  },
+  "ONT": {
+    "icao": "KONT",
+    "city": "Ontario",
+    "name": "Ontario International Airport",
+    "lat": 34.056,
+    "lon": -117.600998,
+    "timezone": "America/Los_Angeles"
+  },
+  "ORD": {
+    "icao": "KORD",
+    "city": "Chicago",
+    "name": "Chicago O'Hare International Airport",
+    "lat": 41.9786,
+    "lon": -87.9048,
+    "timezone": "America/Chicago"
+  },
+  "ORF": {
+    "icao": "KORF",
+    "city": "Norfolk",
+    "name": "Norfolk International Airport",
+    "lat": 36.895341,
+    "lon": -76.201,
+    "timezone": "America/New_York"
+  },
+  "ORH": {
+    "icao": "KORH",
+    "city": "Worcester",
+    "name": "Worcester Regional Airport",
+    "lat": 42.2673,
+    "lon": -71.875702,
+    "timezone": "America/New_York"
+  },
+  "OTH": {
+    "icao": "KOTH",
+    "city": "North Bend",
+    "name": "Southwest Oregon Regional Airport",
+    "lat": 43.41709899902344,
+    "lon": -124.24600219726562,
+    "timezone": "America/Los_Angeles"
+  },
+  "OWB": {
+    "icao": "KOWB",
+    "city": "Owensboro",
+    "name": "Owensboro Daviess County Airport",
+    "lat": 37.74010086,
+    "lon": -87.16680145,
+    "timezone": "America/New_York"
+  },
+  "PAE": {
+    "icao": "KPAE",
+    "city": "Everett",
+    "name": "Seattle Paine Field International Airport",
+    "lat": 47.9063,
+    "lon": -122.281998,
+    "timezone": "America/Los_Angeles"
+  },
+  "PAH": {
+    "icao": "KPAH",
+    "city": "Paducah",
+    "name": "Barkley Regional Airport",
+    "lat": 37.06079864501953,
+    "lon": -88.7738037109375,
+    "timezone": "America/New_York"
+  },
+  "PBG": {
+    "icao": "KPBG",
+    "city": "Plattsburgh",
+    "name": "Plattsburgh International Airport",
+    "lat": 44.650902,
+    "lon": -73.468102,
+    "timezone": "America/New_York"
+  },
+  "PDX": {
+    "icao": "KPDX",
+    "city": "Portland",
+    "name": "Portland International Airport",
+    "lat": 45.588699,
+    "lon": -122.598,
+    "timezone": "America/Los_Angeles"
+  },
+  "PGD": {
+    "icao": "KPGD",
+    "city": "Punta Gorda",
+    "name": "Punta Gorda Airport",
+    "lat": 26.9202,
+    "lon": -81.990501,
+    "timezone": "America/New_York"
+  },
+  "PGV": {
+    "icao": "KPGV",
+    "city": "Greenville",
+    "name": "Pitt-Greenville Airport",
+    "lat": 35.635535,
+    "lon": -77.384262,
+    "timezone": "America/New_York"
+  },
+  "PHF": {
+    "icao": "KPHF",
+    "city": "Newport News",
+    "name": "Newport News Williamsburg International Airport",
+    "lat": 37.131901,
+    "lon": -76.492996,
+    "timezone": "America/New_York"
+  },
+  "PHL": {
+    "icao": "KPHL",
+    "city": "Philadelphia",
+    "name": "Philadelphia International Airport",
+    "lat": 39.871899,
+    "lon": -75.241096,
+    "timezone": "America/New_York"
+  },
+  "PHX": {
+    "icao": "KPHX",
+    "city": "Phoenix",
+    "name": "Phoenix Sky Harbor International Airport",
+    "lat": 33.435302,
+    "lon": -112.005905,
+    "timezone": "America/Phoenix"
+  },
+  "PIA": {
+    "icao": "KPIA",
+    "city": "Peoria",
+    "name": "General Wayne A. Downing Peoria International Airport",
+    "lat": 40.663841,
+    "lon": -89.692631,
+    "timezone": "America/Chicago"
+  },
+  "PIB": {
+    "icao": "KPIB",
+    "city": "Moselle",
+    "name": "Hattiesburg Laurel Regional Airport",
+    "lat": 31.4671,
+    "lon": -89.337097,
+    "timezone": "America/Chicago"
+  },
+  "PIE": {
+    "icao": "KPIE",
+    "city": "Pinellas Park",
+    "name": "St. Petersburg Clearwater International Airport",
+    "lat": 27.9102,
+    "lon": -82.687401,
+    "timezone": "America/New_York"
+  },
+  "PIH": {
+    "icao": "KPIH",
+    "city": "Pocatello",
+    "name": "Pocatello Regional Airport",
+    "lat": 42.9098014831543,
+    "lon": -112.59600067138672,
+    "timezone": "America/Boise"
+  },
+  "PIR": {
+    "icao": "KPIR",
+    "city": "Pierre",
+    "name": "Pierre Regional Airport",
+    "lat": 44.38270187,
+    "lon": -100.2860031,
+    "timezone": "America/Chicago"
+  },
+  "PIT": {
+    "icao": "KPIT",
+    "city": "Pittsburgh",
+    "name": "Pittsburgh International Airport",
+    "lat": 40.491501,
+    "lon": -80.232903,
+    "timezone": "America/New_York"
+  },
+  "PLN": {
+    "icao": "KPLN",
+    "city": "Pellston",
+    "name": "Pellston Regional Airport of Emmet County Airport",
+    "lat": 45.57089996,
+    "lon": -84.79669952,
+    "timezone": "America/New_York"
+  },
+  "PNS": {
+    "icao": "KPNS",
+    "city": "Pensacola",
+    "name": "Pensacola International Airport",
+    "lat": 30.472718,
+    "lon": -87.186639,
+    "timezone": "America/Chicago"
+  },
+  "PQI": {
+    "icao": "KPQI",
+    "city": "Presque Isle",
+    "name": "Presque Isle International Airport",
+    "lat": 46.688999,
+    "lon": -68.0448,
+    "timezone": "America/New_York"
+  },
+  "PRC": {
+    "icao": "KPRC",
+    "city": "Prescott",
+    "name": "Prescott Regional Airport - Ernest A. Love Field",
+    "lat": 34.653502,
+    "lon": -112.419883,
+    "timezone": "America/Phoenix"
+  },
+  "PSC": {
+    "icao": "KPSC",
+    "city": "Pasco",
+    "name": "Tri Cities Airport",
+    "lat": 46.264702,
+    "lon": -119.119003,
+    "timezone": "America/Los_Angeles"
+  },
+  "PSM": {
+    "icao": "KPSM",
+    "city": "Portsmouth",
+    "name": "Portsmouth International Airport at Pease",
+    "lat": 43.0779,
+    "lon": -70.823303,
+    "timezone": "America/New_York"
+  },
+  "PSP": {
+    "icao": "KPSP",
+    "city": "Palm Springs",
+    "name": "Palm Springs International Airport",
+    "lat": 33.8297,
+    "lon": -116.507004,
+    "timezone": "America/Los_Angeles"
+  },
+  "PUB": {
+    "icao": "KPUB",
+    "city": "Pueblo",
+    "name": "Pueblo Memorial Airport",
+    "lat": 38.289101,
+    "lon": -104.497002,
+    "timezone": "America/Denver"
+  },
+  "PUW": {
+    "icao": "KPUW",
+    "city": "Pullman",
+    "name": "Pullman-Moscow Regional Airport",
+    "lat": 46.741601,
+    "lon": -117.11163,
+    "timezone": "America/Los_Angeles"
+  },
+  "PVD": {
+    "icao": "KPVD",
+    "city": "Providence/Warwick",
+    "name": "Rhode Island T. F. Green International Airport",
+    "lat": 41.725038,
+    "lon": -71.425668,
+    "timezone": "America/New_York"
+  },
+  "PVU": {
+    "icao": "KPVU",
+    "city": "Provo",
+    "name": "Provo Municipal Airport",
+    "lat": 40.218894,
+    "lon": -111.722445,
+    "timezone": "America/Denver"
+  },
+  "PWM": {
+    "icao": "KPWM",
+    "city": "Portland",
+    "name": "Portland International Jetport",
+    "lat": 43.646198,
+    "lon": -70.309303,
+    "timezone": "America/New_York"
+  },
+  "RAP": {
+    "icao": "KRAP",
+    "city": "Rapid City",
+    "name": "Rapid City Regional Airport",
+    "lat": 44.0452995300293,
+    "lon": -103.05699920654297,
+    "timezone": "America/Denver"
+  },
+  "RDD": {
+    "icao": "KRDD",
+    "city": "Redding",
+    "name": "Redding Municipal Airport",
+    "lat": 40.50899887,
+    "lon": -122.2929993,
+    "timezone": "America/Los_Angeles"
+  },
+  "RDM": {
+    "icao": "KRDM",
+    "city": "Redmond",
+    "name": "Roberts Field",
+    "lat": 44.254101,
+    "lon": -121.150002,
+    "timezone": "America/Los_Angeles"
+  },
+  "RDU": {
+    "icao": "KRDU",
+    "city": "Raleigh/Durham",
+    "name": "Raleigh-Durham International Airport",
+    "lat": 35.878659,
+    "lon": -78.7873,
+    "timezone": "America/New_York"
+  },
+  "RFD": {
+    "icao": "KRFD",
+    "city": "Chicago/Rockford",
+    "name": "Chicago Rockford International Airport",
+    "lat": 42.1954,
+    "lon": -89.097198,
+    "timezone": "America/Chicago"
+  },
+  "RHI": {
+    "icao": "KRHI",
+    "city": "Rhinelander",
+    "name": "Rhinelander Oneida County Airport",
+    "lat": 45.63119888305664,
+    "lon": -89.46749877929688,
+    "timezone": "America/Chicago"
+  },
+  "RIC": {
+    "icao": "KRIC",
+    "city": "Richmond",
+    "name": "Richmond International Airport",
+    "lat": 37.505199,
+    "lon": -77.319702,
+    "timezone": "America/New_York"
+  },
+  "RKS": {
+    "icao": "KRKS",
+    "city": "Rock Springs",
+    "name": "Southwest Wyoming Regional Airport",
+    "lat": 41.5942,
+    "lon": -109.065001,
+    "timezone": "America/Denver"
+  },
+  "RNO": {
+    "icao": "KRNO",
+    "city": "Reno",
+    "name": "Reno Tahoe International Airport",
+    "lat": 39.4991,
+    "lon": -119.767998,
+    "timezone": "America/Los_Angeles"
+  },
+  "ROA": {
+    "icao": "KROA",
+    "city": "Roanoke",
+    "name": "Roanoke–Blacksburg Regional Airport",
+    "lat": 37.3255,
+    "lon": -79.975403,
+    "timezone": "America/New_York"
+  },
+  "ROC": {
+    "icao": "KROC",
+    "city": "Rochester",
+    "name": "Frederick Douglass Greater Rochester International Airport",
+    "lat": 43.1189,
+    "lon": -77.672401,
+    "timezone": "America/New_York"
+  },
+  "ROW": {
+    "icao": "KROW",
+    "city": "Roswell",
+    "name": "Roswell Air Center Airport",
+    "lat": 33.301601,
+    "lon": -104.530998,
+    "timezone": "America/Denver"
+  },
+  "RST": {
+    "icao": "KRST",
+    "city": "Rochester",
+    "name": "Rochester International Airport",
+    "lat": 43.908298,
+    "lon": -92.5,
+    "timezone": "America/Chicago"
+  },
+  "RSW": {
+    "icao": "KRSW",
+    "city": "Fort Myers",
+    "name": "Southwest Florida International Airport",
+    "lat": 26.534685,
+    "lon": -81.752816,
+    "timezone": "America/New_York"
+  },
+  "SAF": {
+    "icao": "KSAF",
+    "city": "Santa Fe",
+    "name": "Santa Fe Municipal Airport",
+    "lat": 35.6171,
+    "lon": -106.088997,
+    "timezone": "America/Denver"
+  },
+  "SAN": {
+    "icao": "KSAN",
+    "city": "San Diego",
+    "name": "San Diego International Airport",
+    "lat": 32.733601,
+    "lon": -117.190002,
+    "timezone": "America/Los_Angeles"
+  },
+  "SAT": {
+    "icao": "KSAT",
+    "city": "San Antonio",
+    "name": "San Antonio International Airport",
+    "lat": 29.533701,
+    "lon": -98.469803,
+    "timezone": "America/Chicago"
+  },
+  "SAV": {
+    "icao": "KSAV",
+    "city": "Savannah",
+    "name": "Savannah Hilton Head International Airport",
+    "lat": 32.126591,
+    "lon": -81.19998,
+    "timezone": "America/New_York"
+  },
+  "MQT": {
+    "icao": "KSAW",
+    "city": "Gwinn",
+    "name": "Marquette Sawyer Regional Airport",
+    "lat": 46.351498,
+    "lon": -87.395884,
+    "timezone": "America/Chicago"
+  },
+  "SBA": {
+    "icao": "KSBA",
+    "city": "Santa Barbara",
+    "name": "Santa Barbara Municipal Airport",
+    "lat": 34.426201,
+    "lon": -119.839996,
+    "timezone": "America/Los_Angeles"
+  },
+  "SBN": {
+    "icao": "KSBN",
+    "city": "South Bend",
+    "name": "South Bend International Airport",
+    "lat": 41.708304,
+    "lon": -86.316922,
+    "timezone": "America/New_York"
+  },
+  "SBP": {
+    "icao": "KSBP",
+    "city": "San Luis Obispo",
+    "name": "San Luis County Regional Airport",
+    "lat": 35.236801147499996,
+    "lon": -120.641998291,
+    "timezone": "America/Los_Angeles"
+  },
+  "SBY": {
+    "icao": "KSBY",
+    "city": "Salisbury",
+    "name": "Salisbury Ocean City Wicomico Regional Airport",
+    "lat": 38.34049987792969,
+    "lon": -75.51029968261719,
+    "timezone": "America/New_York"
+  },
+  "SCK": {
+    "icao": "KSCK",
+    "city": "Stockton",
+    "name": "Stockton Metropolitan Airport",
+    "lat": 37.893279,
+    "lon": -121.238079,
+    "timezone": "America/Los_Angeles"
+  },
+  "SDF": {
+    "icao": "KSDF",
+    "city": "Louisville",
+    "name": "Louisville Muhammad Ali International Airport",
+    "lat": 38.1706,
+    "lon": -85.735076,
+    "timezone": "America/New_York"
+  },
+  "SEA": {
+    "icao": "KSEA",
+    "city": "Seattle",
+    "name": "Seattle–Tacoma International Airport",
+    "lat": 47.447943,
+    "lon": -122.310276,
+    "timezone": "America/Los_Angeles"
+  },
+  "SFB": {
+    "icao": "KSFB",
+    "city": "Orlando",
+    "name": "Orlando Sanford International Airport",
+    "lat": 28.774277,
+    "lon": -81.234626,
+    "timezone": "America/New_York"
+  },
+  "SFO": {
+    "icao": "KSFO",
+    "city": "San Francisco",
+    "name": "San Francisco International Airport",
+    "lat": 37.619806,
+    "lon": -122.374821,
+    "timezone": "America/Los_Angeles"
+  },
+  "SGF": {
+    "icao": "KSGF",
+    "city": "Springfield",
+    "name": "Springfield Branson National Airport",
+    "lat": 37.245047,
+    "lon": -93.388596,
+    "timezone": "America/Chicago"
+  },
+  "SGU": {
+    "icao": "KSGU",
+    "city": "St George",
+    "name": "St George Regional Airport",
+    "lat": 37.036389,
+    "lon": -113.510306,
+    "timezone": "America/Denver"
+  },
+  "SHD": {
+    "icao": "KSHD",
+    "city": "Weyers Cave",
+    "name": "Shenandoah Valley Regional Airport",
+    "lat": 38.263802,
+    "lon": -78.8964,
+    "timezone": "America/New_York"
+  },
+  "SHV": {
+    "icao": "KSHV",
+    "city": "Shreveport",
+    "name": "Shreveport Regional Airport",
+    "lat": 32.444747,
+    "lon": -93.826741,
+    "timezone": "America/Chicago"
+  },
+  "SJC": {
+    "icao": "KSJC",
+    "city": "San Jose",
+    "name": "Mineta San Jose International Airport",
+    "lat": 37.362452,
+    "lon": -121.929188,
+    "timezone": "America/Los_Angeles"
+  },
+  "SJT": {
+    "icao": "KSJT",
+    "city": "San Angelo",
+    "name": "San Angelo Regional Mathis Field",
+    "lat": 31.35770034790039,
+    "lon": -100.49600219726562,
+    "timezone": "America/Chicago"
+  },
+  "SLC": {
+    "icao": "KSLC",
+    "city": "Salt Lake City",
+    "name": "Salt Lake City International Airport",
+    "lat": 40.78886,
+    "lon": -111.979866,
+    "timezone": "America/Denver"
+  },
+  "SLN": {
+    "icao": "KSLN",
+    "city": "Salina",
+    "name": "Salina Municipal Airport",
+    "lat": 38.79100036621094,
+    "lon": -97.6521987915039,
+    "timezone": "America/Chicago"
+  },
+  "SMF": {
+    "icao": "KSMF",
+    "city": "Sacramento",
+    "name": "Sacramento International Airport",
+    "lat": 38.6954,
+    "lon": -121.591003,
+    "timezone": "America/Los_Angeles"
+  },
+  "SMX": {
+    "icao": "KSMX",
+    "city": "Santa Maria",
+    "name": "Santa Maria Public Airport Captain G Allan Hancock Field",
+    "lat": 34.898899,
+    "lon": -120.457001,
+    "timezone": "America/Los_Angeles"
+  },
+  "SNA": {
+    "icao": "KSNA",
+    "city": "Santa Ana",
+    "name": "John Wayne Orange County International Airport",
+    "lat": 33.675063,
+    "lon": -117.869281,
+    "timezone": "America/Los_Angeles"
+  },
+  "SPI": {
+    "icao": "KSPI",
+    "city": "Springfield",
+    "name": "Abraham Lincoln Capital Airport",
+    "lat": 39.844101,
+    "lon": -89.677902,
+    "timezone": "America/Chicago"
+  },
+  "SPS": {
+    "icao": "KSPS",
+    "city": "Wichita Falls",
+    "name": "Wichita Falls Municipal Airport / Sheppard Air Force Base",
+    "lat": 33.9888,
+    "lon": -98.491898,
+    "timezone": "America/Chicago"
+  },
+  "SRQ": {
+    "icao": "KSRQ",
+    "city": "Sarasota/Bradenton",
+    "name": "Sarasota Bradenton International Airport",
+    "lat": 27.394631,
+    "lon": -82.554359,
+    "timezone": "America/New_York"
+  },
+  "STC": {
+    "icao": "KSTC",
+    "city": "Saint Cloud",
+    "name": "Saint Cloud Regional Airport",
+    "lat": 45.5466,
+    "lon": -94.059898,
+    "timezone": "America/Chicago"
+  },
+  "STL": {
+    "icao": "KSTL",
+    "city": "St Louis",
+    "name": "St. Louis Lambert International Airport",
+    "lat": 38.748697,
+    "lon": -90.370003,
+    "timezone": "America/Chicago"
+  },
+  "STS": {
+    "icao": "KSTS",
+    "city": "Santa Rosa",
+    "name": "Charles M. Schulz Sonoma County Airport",
+    "lat": 38.50899887,
+    "lon": -122.8130035,
+    "timezone": "America/Los_Angeles"
+  },
+  "SUN": {
+    "icao": "KSUN",
+    "city": "Hailey",
+    "name": "Friedman Memorial Airport",
+    "lat": 43.50439835,
+    "lon": -114.2959976,
+    "timezone": "America/Boise"
+  },
+  "SUX": {
+    "icao": "KSUX",
+    "city": "Sioux City",
+    "name": "Sioux Gateway Airport / Brigadier General Bud Day Field",
+    "lat": 42.397605,
+    "lon": -96.382237,
+    "timezone": "America/Chicago"
+  },
+  "SWF": {
+    "icao": "KSWF",
+    "city": "Newburgh",
+    "name": "New York Stewart International Airport",
+    "lat": 41.50421,
+    "lon": -74.108901,
+    "timezone": "America/New_York"
+  },
+  "SWO": {
+    "icao": "KSWO",
+    "city": "Stillwater",
+    "name": "Stillwater Regional Airport",
+    "lat": 36.162132,
+    "lon": -97.085581,
+    "timezone": "America/Chicago"
+  },
+  "SYR": {
+    "icao": "KSYR",
+    "city": "Syracuse",
+    "name": "Syracuse Hancock International Airport",
+    "lat": 43.11119842529297,
+    "lon": -76.1063003540039,
+    "timezone": "America/New_York"
+  },
+  "TLH": {
+    "icao": "KTLH",
+    "city": "Tallahassee",
+    "name": "Tallahassee International Airport",
+    "lat": 30.401209,
+    "lon": -84.35433,
+    "timezone": "America/New_York"
+  },
+  "TOL": {
+    "icao": "KTOL",
+    "city": "Toledo",
+    "name": "Eugene F. Kranz Toledo Express Airport",
+    "lat": 41.5868,
+    "lon": -83.8078,
+    "timezone": "America/New_York"
+  },
+  "TPA": {
+    "icao": "KTPA",
+    "city": "Tampa",
+    "name": "Tampa International Airport",
+    "lat": 27.9755,
+    "lon": -82.533203,
+    "timezone": "America/New_York"
+  },
+  "TRI": {
+    "icao": "KTRI",
+    "city": "Blountville",
+    "name": "Tri-Cities Regional TN/VA Airport",
+    "lat": 36.475201,
+    "lon": -82.407401,
+    "timezone": "America/New_York"
+  },
+  "TTN": {
+    "icao": "KTTN",
+    "city": "Ewing Township",
+    "name": "Trenton Mercer Airport",
+    "lat": 40.276699,
+    "lon": -74.813499,
+    "timezone": "America/New_York"
+  },
+  "TUL": {
+    "icao": "KTUL",
+    "city": "Tulsa",
+    "name": "Tulsa International Airport",
+    "lat": 36.197084,
+    "lon": -95.886225,
+    "timezone": "America/Chicago"
+  },
+  "TUS": {
+    "icao": "KTUS",
+    "city": "Tucson",
+    "name": "Tucson International Airport",
+    "lat": 32.115004,
+    "lon": -110.938053,
+    "timezone": "America/Phoenix"
+  },
+  "TVC": {
+    "icao": "KTVC",
+    "city": "Traverse City",
+    "name": "Cherry Capital Airport",
+    "lat": 44.741402,
+    "lon": -85.582199,
+    "timezone": "America/New_York"
+  },
+  "TWF": {
+    "icao": "KTWF",
+    "city": "Twin Falls",
+    "name": "Joslin Field Magic Valley Regional Airport",
+    "lat": 42.4818,
+    "lon": -114.487999,
+    "timezone": "America/Boise"
+  },
+  "TXK": {
+    "icao": "KTXK",
+    "city": "Texarkana",
+    "name": "Texarkana Regional Airport (Webb Field)",
+    "lat": 33.453701,
+    "lon": -93.990997,
+    "timezone": "America/Chicago"
+  },
+  "TYR": {
+    "icao": "KTYR",
+    "city": "Tyler",
+    "name": "Tyler Pounds Regional Airport",
+    "lat": 32.35409927368164,
+    "lon": -95.40239715576172,
+    "timezone": "America/Chicago"
+  },
+  "TYS": {
+    "icao": "KTYS",
+    "city": "Knoxville/Maryville",
+    "name": "McGhee Tyson Airport",
+    "lat": 35.811001,
+    "lon": -83.994003,
+    "timezone": "America/Chicago"
+  },
+  "UIN": {
+    "icao": "KUIN",
+    "city": "Quincy",
+    "name": "Quincy Regional Airport Baldwin Field",
+    "lat": 39.942699,
+    "lon": -91.194603,
+    "timezone": "America/Chicago"
+  },
+  "SCE": {
+    "icao": "KUNV",
+    "city": "State College",
+    "name": "State College Regional Airport",
+    "lat": 40.849374,
+    "lon": -77.84852,
+    "timezone": "America/New_York"
+  },
+  "VEL": {
+    "icao": "KVEL",
+    "city": "Vernal",
+    "name": "Vernal Regional Airport",
+    "lat": 40.436214,
+    "lon": -109.511661,
+    "timezone": "America/Denver"
+  },
+  "VLD": {
+    "icao": "KVLD",
+    "city": "Valdosta",
+    "name": "Valdosta Regional Airport",
+    "lat": 30.782499313354492,
+    "lon": -83.27670288085938,
+    "timezone": "America/New_York"
+  },
+  "VPS": {
+    "icao": "KVPS",
+    "city": "Valparaiso",
+    "name": "Destin-Fort Walton Beach Airport",
+    "lat": 30.481315,
+    "lon": -86.515839,
+    "timezone": "America/Chicago"
+  },
+  "WYS": {
+    "icao": "KWYS",
+    "city": "West Yellowstone",
+    "name": "Yellowstone Airport",
+    "lat": 44.6884,
+    "lon": -111.117996,
+    "timezone": "America/Denver"
+  },
+  "XNA": {
+    "icao": "KXNA",
+    "city": "Fayetteville/Springdale/Rogers",
+    "name": "Northwest Arkansas National Airport",
+    "lat": 36.281898,
+    "lon": -94.306801,
+    "timezone": "America/Chicago"
+  },
+  "XWA": {
+    "icao": "KXWA",
+    "city": "Williston",
+    "name": "Williston Basin International Airport",
+    "lat": 48.260863,
+    "lon": -103.75116,
+    "timezone": "America/Chicago"
+  },
+  "YKM": {
+    "icao": "KYKM",
+    "city": "Yakima",
+    "name": "Yakima Air Terminal McAllister Field",
+    "lat": 46.56819916,
+    "lon": -120.5439987,
+    "timezone": "America/Los_Angeles"
+  },
+  "PPG": {
+    "icao": "NSTU",
+    "city": "Pago Pago",
+    "name": "Pago Pago International Airport",
+    "lat": -14.331,
+    "lon": -170.710007,
+    "timezone": "America/New_York"
+  },
+  "BET": {
+    "icao": "PABE",
+    "city": "Bethel",
+    "name": "Bethel Airport",
+    "lat": 60.77980042,
+    "lon": -161.8379974,
+    "timezone": "America/Anchorage"
+  },
+  "BRW": {
+    "icao": "PABR",
+    "city": "Utqiaġvik",
+    "name": "Wiley Post Will Rogers Memorial Airport",
+    "lat": 71.285402,
+    "lon": -156.766008,
+    "timezone": "America/Anchorage"
+  },
+  "CDV": {
+    "icao": "PACV",
+    "city": "Cordova",
+    "name": "Merle K (Mudhole) Smith Airport",
+    "lat": 60.491798,
+    "lon": -145.477997,
+    "timezone": "America/Anchorage"
+  },
+  "ADK": {
+    "icao": "PADK",
+    "city": "Adak",
+    "name": "Adak Airport",
+    "lat": 51.883564,
+    "lon": -176.642783,
+    "timezone": "America/Anchorage"
+  },
+  "DLG": {
+    "icao": "PADL",
+    "city": "Dillingham",
+    "name": "Dillingham Airport",
+    "lat": 59.04470062,
+    "lon": -158.5050049,
+    "timezone": "America/Anchorage"
+  },
+  "ADQ": {
+    "icao": "PADQ",
+    "city": "Kodiak",
+    "name": "Kodiak Airport",
+    "lat": 57.75,
+    "lon": -152.4940033,
+    "timezone": "America/Anchorage"
+  },
+  "DUT": {
+    "icao": "PADU",
+    "city": "Unalaska",
+    "name": "Tom Madsen (Dutch Harbor) Airport",
+    "lat": 53.89881,
+    "lon": -166.544996,
+    "timezone": "America/Anchorage"
+  },
+  "FAI": {
+    "icao": "PAFA",
+    "city": "Fairbanks",
+    "name": "Fairbanks International Airport",
+    "lat": 64.815102,
+    "lon": -147.856003,
+    "timezone": "America/Anchorage"
+  },
+  "GST": {
+    "icao": "PAGS",
+    "city": "Gustavus",
+    "name": "Gustavus Airport",
+    "lat": 58.4253006,
+    "lon": -135.7070007,
+    "timezone": "America/Anchorage"
+  },
+  "JNU": {
+    "icao": "PAJN",
+    "city": "Juneau",
+    "name": "Juneau International Airport",
+    "lat": 58.354935,
+    "lon": -134.574416,
+    "timezone": "America/Anchorage"
+  },
+  "AKN": {
+    "icao": "PAKN",
+    "city": "King Salmon",
+    "name": "King Salmon Airport",
+    "lat": 58.677845,
+    "lon": -156.651965,
+    "timezone": "America/Anchorage"
+  },
+  "KTN": {
+    "icao": "PAKT",
+    "city": "Ketchikan",
+    "name": "Ketchikan International Airport",
+    "lat": 55.35559845,
+    "lon": -131.7140045,
+    "timezone": "America/Anchorage"
+  },
+  "ANC": {
+    "icao": "PANC",
+    "city": "Anchorage",
+    "name": "Ted Stevens Anchorage International Airport",
+    "lat": 61.179004,
+    "lon": -149.992561,
+    "timezone": "America/Anchorage"
+  },
+  "OME": {
+    "icao": "PAOM",
+    "city": "Nome",
+    "name": "Nome Airport",
+    "lat": 64.51219940185547,
+    "lon": -165.44500732421875,
+    "timezone": "America/Anchorage"
+  },
+  "OTZ": {
+    "icao": "PAOT",
+    "city": "Kotzebue",
+    "name": "Ralph Wien Memorial Airport",
+    "lat": 66.88469696,
+    "lon": -162.598999,
+    "timezone": "America/Anchorage"
+  },
+  "PSG": {
+    "icao": "PAPG",
+    "city": "Petersburg",
+    "name": "Petersburg James A Johnson Airport",
+    "lat": 56.80170059,
+    "lon": -132.9450073,
+    "timezone": "America/Anchorage"
+  },
+  "SCC": {
+    "icao": "PASC",
+    "city": "Deadhorse",
+    "name": "Deadhorse Airport",
+    "lat": 70.19470215,
+    "lon": -148.4649963,
+    "timezone": "America/Anchorage"
+  },
+  "SIT": {
+    "icao": "PASI",
+    "city": "Sitka",
+    "name": "Sitka Rocky Gutierrez Airport",
+    "lat": 57.04710006713867,
+    "lon": -135.36199951171875,
+    "timezone": "America/Anchorage"
+  },
+  "WRG": {
+    "icao": "PAWG",
+    "city": "Wrangell",
+    "name": "Wrangell Airport",
+    "lat": 56.48429871,
+    "lon": -132.3699951,
+    "timezone": "America/Anchorage"
+  },
+  "YAK": {
+    "icao": "PAYA",
+    "city": "Yakutat",
+    "name": "Yakutat Airport",
+    "lat": 59.508717,
+    "lon": -139.660435,
+    "timezone": "America/Anchorage"
+  },
+  "SPN": {
+    "icao": "PGSN",
+    "city": "I Fadang, Saipan",
+    "name": "Saipan International Airport",
+    "lat": 15.119384,
+    "lon": 145.728848,
+    "timezone": "America/New_York"
+  },
+  "GUM": {
+    "icao": "PGUM",
+    "city": "Hagåtña",
+    "name": "Antonio B. Won Pat International Airport",
+    "lat": 13.485,
+    "lon": 144.797282,
+    "timezone": "America/New_York"
+  },
+  "JHM": {
+    "icao": "PHJH",
+    "city": "Lahaina",
+    "name": "Kapalua Airport",
+    "lat": 20.9629,
+    "lon": -156.673004,
+    "timezone": "Pacific/Honolulu"
+  },
+  "KOA": {
+    "icao": "PHKO",
+    "city": "Kailua-Kona",
+    "name": "Ellison Onizuka Kona International Airport at Keāhole",
+    "lat": 19.738783,
+    "lon": -156.045603,
+    "timezone": "Pacific/Honolulu"
+  },
+  "LIH": {
+    "icao": "PHLI",
+    "city": "Lihue, Kauai",
+    "name": "Lihue Airport",
+    "lat": 21.974393,
+    "lon": -159.337146,
+    "timezone": "Pacific/Honolulu"
+  },
+  "MKK": {
+    "icao": "PHMK",
+    "city": "Kaunakakai",
+    "name": "Molokai Airport",
+    "lat": 21.152901,
+    "lon": -157.095993,
+    "timezone": "Pacific/Honolulu"
+  },
+  "HNL": {
+    "icao": "PHNL",
+    "city": "Honolulu, Oahu",
+    "name": "Daniel K. Inouye International Airport",
+    "lat": 21.318387,
+    "lon": -157.92567,
+    "timezone": "Pacific/Honolulu"
+  },
+  "LNY": {
+    "icao": "PHNY",
+    "city": "Lanai City",
+    "name": "Lanai Airport",
+    "lat": 20.785675,
+    "lon": -156.951324,
+    "timezone": "Pacific/Honolulu"
+  },
+  "OGG": {
+    "icao": "PHOG",
+    "city": "Kahului",
+    "name": "Kahului International Airport",
+    "lat": 20.896263,
+    "lon": -156.431837,
+    "timezone": "Pacific/Honolulu"
+  },
+  "ITO": {
+    "icao": "PHTO",
+    "city": "Hilo",
+    "name": "Hilo International Airport",
+    "lat": 19.72135,
+    "lon": -155.045428,
+    "timezone": "Pacific/Honolulu"
+  },
+  "STT": {
+    "icao": "TIST",
+    "city": "Charlotte Amalie",
+    "name": "Cyril E. King Airport",
+    "lat": 18.337243,
+    "lon": -64.973349,
+    "timezone": "America/New_York"
+  },
+  "STX": {
+    "icao": "TISX",
+    "city": "Christiansted",
+    "name": "Henry E. Rohlsen Airport",
+    "lat": 17.701413,
+    "lon": -64.802608,
+    "timezone": "America/New_York"
+  },
+  "BQN": {
+    "icao": "TJBQ",
+    "city": "Aguadilla",
+    "name": "Rafael Hernández International Airport",
+    "lat": 18.4949,
+    "lon": -67.129402,
+    "timezone": "America/New_York"
+  },
+  "PSE": {
+    "icao": "TJPS",
+    "city": "Ponce",
+    "name": "Mercedita International Airport",
+    "lat": 18.008301,
+    "lon": -66.563004,
+    "timezone": "America/New_York"
+  },
+  "SJU": {
+    "icao": "TJSJ",
+    "city": "San Juan",
+    "name": "Luis Munoz Marin International Airport",
+    "lat": 18.4394,
+    "lon": -66.001801,
+    "timezone": "America/New_York"
+  },
+  "PBI": {
+    "icao": "KPBI",
+    "city": "West Palm Beach",
+    "name": "Palm Beach International Airport",
+    "lat": 26.6832,
+    "lon": -80.0956,
+    "timezone": "America/New_York"
+  },
+  "BFM": {
+    "icao": "KBFM",
+    "city": "Mobile",
+    "name": "Mobile Downtown Airport",
+    "lat": 30.6268,
+    "lon": -88.0681,
+    "timezone": "America/Chicago"
+  },
+  "BJI": {
+    "icao": "KBJI",
+    "city": "Bemidji",
+    "name": "Bemidji Regional Airport",
+    "lat": 47.5094,
+    "lon": -94.9337,
+    "timezone": "America/Chicago"
+  },
+  "DRT": {
+    "icao": "KDRT",
+    "city": "Del Rio",
+    "name": "Del Rio International Airport",
+    "lat": 29.3742,
+    "lon": -100.9272,
+    "timezone": "America/Chicago"
+  }
+}

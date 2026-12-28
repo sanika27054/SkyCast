@@ -1,0 +1,17 @@
+{
+  "name": "SkyCast Flight Delay Predictor",
+  "short_name": "SkyCast",
+  "description": "U.S. flight delay intelligence using historical flight records.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#11110f",
+  "theme_color": "#11110f",
+  "icons": [
+    {
+      "src": "/static/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

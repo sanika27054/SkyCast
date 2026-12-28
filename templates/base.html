@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11110f">
+  <meta name="description" content="SKYCAST flight delay intelligence.">
+  <link rel="manifest" href="{{ url_for('static', filename='manifest.json') }}">
+  <title>{{ page_title }} | SKYCAST</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Roboto+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='base.css') }}">
+  {% block styles %}{% endblock %}
+</head>
+<body data-user-signed-in="{{ 'true' if user else 'false' }}">
+  <div class="app-frame" id="app-frame">
+    <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+      <a class="brand" href="{{ url_for('home') }}" aria-label="SKYCAST home">
+        <span class="brand-mark">SC</span>
+        <span class="brand-name">SKYCAST</span>
+      </a>
+      <div class="sidebar-rule"></div>
+      <p class="nav-caption">FLIGHT INTELLIGENCE</p>
+      <nav class="side-nav">
+        {% for item in navigation %}
+        <a class="nav-link{% if request.path == item.href %} active{% endif %}" href="{{ item.href }}" {% if request.path == item.href %}aria-current="page"{% endif %}>
+          <span class="nav-code" aria-hidden="true">{{ item.code }}</span><span>{{ item.label }}</span>
+        </a>
+        {% endfor %}
+      </nav>
+      <div class="sidebar-bottom">
+        <span class="sidebar-status"><i aria-hidden="true"></i> DATA WINDOW</span>
+        <span class="sidebar-period">{{ data_period }}</span>
+        <span class="sidebar-note">Historical estimates are not live flight status.</span>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Collapse navigation" aria-expanded="true">
+          <span aria-hidden="true">≡</span>
+        </button>
+        <div class="topbar-label"><span>UNITED STATES</span><span class="topbar-separator">/</span><span>DOMESTIC FLIGHTS</span></div>
+        <div class="topbar-right">
+          <span class="topbar-period">BTS HISTORY</span>
+          <span class="topbar-mark">SC / INTELLIGENCE</span>
+          <div class="account-actions">
+            <button id="history-open" type="button">{{ "SEARCHES" if user else "HISTORY" }}</button>
+            {% if user %}
+            <button id="logout-button" type="button">SIGN OUT</button>
+            {% else %}
+            <button id="sign-in-open" type="button">LOG IN</button>
+            {% endif %}
+          </div>
+        </div>
+      </header>
+
+      <main class="page-content">
+        <div class="page-title-row">
+          <div>
+            <p class="page-kicker">{{ page_kicker }}</p>
+            <h1>{{ page_title }}</h1>
+          </div>
+          {% block page_actions %}{% endblock %}
+        </div>
+        {% block content %}{% endblock %}
+        <footer class="page-footer">
+          <span>SKYCAST / FLIGHT INTELLIGENCE</span>
+          <span>Historical model estimates are not official airline status.</span>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    {% for item in navigation %}
+    <a class="mobile-nav-link{% if request.path == item.href %} active{% endif %}" href="{{ item.href }}" {% if request.path == item.href %}aria-current="page"{% endif %}>
+      <span class="nav-code" aria-hidden="true">{{ item.code }}</span><span>{{ item.short_label or item.label }}</span>
+    </a>
+    {% endfor %}
+  </nav>
+
+  <dialog id="auth-dialog" class="site-dialog">
+    <button class="dialog-close" type="button" data-dialog-close="auth-dialog" aria-label="Close">CLOSE</button>
+    <div class="auth-tabs" role="tablist">
+      <button id="sign-in-tab" class="auth-tab active" type="button" role="tab" aria-selected="true">LOG IN</button>
+      <button id="sign-up-tab" class="auth-tab" type="button" role="tab" aria-selected="false">CREATE ACCOUNT</button>
+    </div>
+    <h2 id="auth-heading">Welcome back</h2>
+    <p class="dialog-note">Browse as a guest. Log in to sync searches.</p>
+    <a class="google-login" href="{{ url_for('google_login') }}"><span aria-hidden="true">G</span>Continue with Google</a>
+    <p class="auth-divider">OR USE EMAIL</p>
+    <form id="auth-form">
+      <div id="auth-name-field" class="dialog-field" hidden>
+        <label for="auth-name">NAME</label><input id="auth-name" name="name" autocomplete="name" minlength="2">
+      </div>
+      <div class="dialog-field">
+        <label for="auth-email">EMAIL</label><input id="auth-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="dialog-field">
+        <label for="auth-password">PASSWORD</label><input id="auth-password" name="password" type="password" autocomplete="current-password" minlength="8" required>
+      </div>
+      <p id="auth-error" class="dialog-error" role="alert"></p>
+      <button id="auth-submit" class="dialog-submit" type="submit">LOG IN</button>
+    </form>
+  </dialog>
+  <dialog id="history-dialog" class="site-dialog history-dialog">
+    <button class="dialog-close" type="button" data-dialog-close="history-dialog" aria-label="Close">CLOSE</button>
+    <p class="page-kicker">FLIGHT HISTORY</p>
+    <h2>Saved searches</h2>
+    <p id="history-state" class="dialog-note" aria-live="polite"></p>
+    <div id="history-list" class="history-list"></div>
+  </dialog>
+
+  <script src="{{ url_for('static', filename='base.js') }}" defer></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

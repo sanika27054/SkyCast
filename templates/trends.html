@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% set page_title = "Trends" %}
+{% set page_kicker = "HISTORY / DEPARTURE DELAY PATTERNS" %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='trends.css') }}">
+{% endblock %}
+
+{% block content %}
+<section class="trend-intro">
+  <div><p class="section-index">HISTORICAL PERFORMANCE</p><h2>Departure patterns</h2></div>
+  <p>Delay patterns by hour, weekday and month.</p>
+</section>
+
+<form id="trend-filters" class="trend-filters">
+  <label for="trend-airport">ORIGIN AIRPORT
+    <select id="trend-airport" name="airport">
+      <option value="">All origins</option>
+      {% for code, name in airports %}
+      <option value="{{ code }}">{{ name }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <label for="trend-airline">AIRLINE
+    <select id="trend-airline" name="airline">
+      <option value="">All airlines</option>
+      {% for code in summary_airlines %}<option value="{{ code }}">{{ airline_names.get(code, code) }} / {{ code }}</option>{% endfor %}
+    </select>
+  </label>
+  <button type="submit">APPLY FILTERS <span aria-hidden="true">-&gt;</span></button>
+</form>
+
+<div class="trend-status" id="trend-status" role="status" aria-live="polite">Loading trends...</div>
+<div id="trend-error" class="trend-error" role="alert" hidden>
+  <span id="trend-error-message"></span><button id="trend-retry" type="button">RETRY</button>
+</div>
+<p id="trend-period" class="coverage-label"></p>
+<div id="trend-empty" class="trend-empty" hidden>No eligible historical records match these filters.</div>
+<div id="trend-results" class="trend-grid" hidden>
+  <section class="trend-chart-panel">
+    <div class="trend-chart-heading"><p class="section-index">01 / DAILY SCHEDULE</p><h3>Delay rate by hour</h3><span>ORIGIN LOCAL TIME</span></div>
+    <p id="hour-chart-state" class="chart-state"></p>
+    <div class="chart-container"><canvas id="hour-chart" role="img" aria-label="Historical departure delay rate by scheduled hour"></canvas></div>
+  </section>
+  <section class="trend-chart-panel">
+    <div class="trend-chart-heading"><p class="section-index">02 / WEEKLY SCHEDULE</p><h3>Delay rate by weekday</h3><span>MONDAY TO SUNDAY</span></div>
+    <p id="weekday-chart-state" class="chart-state"></p>
+    <div class="chart-container"><canvas id="weekday-chart" role="img" aria-label="Historical departure delay rate by weekday"></canvas></div>
+  </section>
+  <section class="trend-chart-panel month-chart-panel">
+    <div class="trend-chart-heading"><p class="section-index">03 / SEASONAL COVERAGE</p><h3>Delay rate by month</h3><span>OBSERVED DATA WINDOW</span></div>
+    <p id="month-chart-state" class="chart-state"></p>
+    <div class="chart-container"><canvas id="month-chart" role="img" aria-label="Historical departure delay rate by month"></canvas></div>
+  </section>
+</div>
+<p class="trend-footnote">Rates use all eligible BTS records in the periods shown. Model training used a separate monthly sample.</p>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+<script src="{{ url_for('static', filename='trends.js') }}" defer></script>
+{% endblock %}

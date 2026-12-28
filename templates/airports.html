@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+
+{% set page_title = "Airports & Airlines" %}
+{% set page_kicker = "NETWORK / AIRPORTS AND CARRIERS" %}
+
+{% block styles %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="{{ url_for('static', filename='airports.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="section-tabs" role="tablist" aria-label="Airport and airline views">
+  <button id="airport-tab" class="section-tab active" type="button" role="tab" aria-selected="true" aria-controls="airport-view">AIRPORTS</button>
+  <button id="airline-tab" class="section-tab" type="button" role="tab" aria-selected="false" aria-controls="airline-view">AIRLINES</button>
+</div>
+
+<section id="airport-view" role="tabpanel" aria-labelledby="airport-tab">
+  <div class="airport-intro">
+    <div><p class="section-index">01 / AIRPORT PERFORMANCE</p><h2>Search the network</h2></div>
+    <p>Airport performance, local delay patterns and route rankings.</p>
+  </div>
+  <form id="airport-search-form" class="airport-search-form">
+    <label for="airport-search">AIRPORT / CODE OR CITY</label>
+    <div class="airport-search-controls">
+      <input id="airport-search" type="search" list="airport-list" placeholder="Search airport or enter code" autocomplete="off" required>
+      <datalist id="airport-list">
+        {% for code, name in airports %}<option value="{{ name }}" label="{{ code }}"></option>{% endfor %}
+      </datalist>
+      <button type="submit">LOAD AIRPORT <span aria-hidden="true">-&gt;</span></button>
+    </div>
+  </form>
+
+  <div class="airport-layout">
+    <section class="map-column">
+      <div class="section-title"><h3>LOWER 48 / AIRPORT NETWORK</h3><span class="period-label">BTS SUMMARY WINDOW</span></div>
+      <div class="map-toolbar">
+        <div class="map-legend" aria-label="Map legend">
+          <span><i class="legend-airport" aria-hidden="true"></i>AIRPORT</span>
+          <span><i class="legend-route" aria-hidden="true"></i>DELAY ROUTE</span>
+        </div>
+        <div class="map-actions">
+          <button id="map-route-toggle" type="button" aria-pressed="true">ROUTES ON</button>
+          <button id="map-reset" type="button">RESET</button>
+          <button id="map-fullscreen" type="button">EXPAND</button>
+        </div>
+      </div>
+      <div id="map-shell" class="map-shell">
+        <div id="airport-map" role="application" aria-label="Interactive map of U.S. airports and historical delay routes"></div>
+        <button id="map-fullscreen-exit" class="map-fullscreen-exit" type="button">EXIT FULL SCREEN</button>
+        <span class="map-stamp">HISTORICAL / NOT LIVE POSITIONS</span>
+      </div>
+      <p id="map-state" class="map-state" role="status">Loading airport map...</p>
+    </section>
+    <section class="airport-details">
+      <div id="airport-loading" class="data-state" role="status">Select an airport from the map or search by name.</div>
+      <div id="airport-error" class="data-error" role="alert" hidden></div>
+      <div id="airport-summary" hidden>
+        <div class="airport-heading">
+          <div><p class="section-index">SELECTED AIRPORT</p><h3 id="airport-name"></h3></div>
+          <span id="airport-code" class="airport-code"></span>
+        </div>
+        <p id="airport-period" class="period-label"></p>
+        <div class="airport-metric"><span>DEPARTURE DELAY RATE</span><strong id="airport-delay-rate"></strong><small id="airport-flight-count"></small></div>
+        <div class="section-title"><h3>DELAY RATE BY LOCAL DEPARTURE HOUR</h3></div>
+        <div class="airport-chart-wrap"><p id="airport-chart-state" class="chart-state"></p><canvas id="airport-hour-chart" role="img" aria-label="Airport delay rate by scheduled departure hour"></canvas></div>
+        <div class="section-title route-section-title"><h3>HIGHEST OBSERVED ROUTE RATES</h3><span>COUNT SHOWN</span></div>
+        <div id="airport-routes" class="route-list"></div>
+      </div>
+    </section>
+  </div>
+</section>
+
+<section id="airline-view" role="tabpanel" aria-labelledby="airline-tab" hidden>
+  <div class="airport-intro">
+    <div><p class="section-index">02 / CARRIER PERFORMANCE</p><h2>Compare airlines</h2></div>
+    <p>Observed departure performance across the reporting airlines.</p>
+  </div>
+  <p id="airline-period" class="coverage-label"></p>
+  <div class="airline-comparison">
+    <section class="airline-ranking">
+      <div class="section-title"><h3>RANKING / LOWEST TO HIGHEST RATE</h3><span>ALL ELIGIBLE RECORDS</span></div>
+      <div id="airline-ranking-state" class="data-state">Loading carrier performance...</div>
+      <div id="airline-ranking-error" class="data-error" role="alert" hidden></div>
+      <div id="airline-ranking" class="ranking-table" hidden></div>
+    </section>
+    <section class="comparison-panel">
+      <p class="section-index">CARRIER COMPARISON</p>
+      <h3>Compare observed rates</h3>
+      <form id="airline-comparison-form" class="comparison-form">
+        <label for="airline-a">FIRST AIRLINE</label>
+        <select id="airline-a">{% for code in summary_airlines %}<option value="{{ code }}">{{ airline_names.get(code, code) }} / {{ code }}</option>{% endfor %}</select>
+        <label for="airline-b">SECOND AIRLINE</label>
+        <select id="airline-b">{% for code in summary_airlines %}<option value="{{ code }}"{% if loop.index == 2 %} selected{% endif %}>{{ airline_names.get(code, code) }} / {{ code }}</option>{% endfor %}</select>
+        <button type="submit">COMPARE</button>
+      </form>
+      <div id="airline-comparison-result" class="comparison-result" aria-live="polite">Choose two carriers to compare their observed rates.</div>
+      <p class="comparison-note">Historical rates include eligible flight counts; they are not flight predictions.</p>
+    </section>
+  </div>
+</section>
+
+<script id="airport-points" type="application/json">{{ airport_points|tojson }}</script>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+<script src="{{ url_for('static', filename='airports.js') }}" defer></script>
+{% endblock %}

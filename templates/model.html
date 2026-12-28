@@ -1,0 +1,121 @@
+{% extends "base.html" %}
+
+{% set page_title = "Model" %}
+{% set page_kicker = "METHOD / TIME-BASED EVALUATION" %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='model.css') }}">
+{% endblock %}
+
+{% block content %}
+<section class="model-lead">
+  <div><p class="section-index">MODEL CARD / DEPLOYED ESTIMATOR</p><h2>{{ r.get("model", {}).get("name", "Delay prediction model") }}</h2></div>
+  <p>Holdout results are from September–October 2026. Model and thresholds were chosen using July–August only.</p>
+</section>
+
+<section class="model-facts" aria-label="Dataset and evaluation details">
+  <div class="model-fact"><span>MODEL DATA</span><strong>{{ r.get("dataset_period", "Unavailable") }}</strong><small>Recent BTS records only</small></div>
+  <div class="model-fact"><span>SOURCE RECORDS</span><strong>{{ "{:,}".format(r.get("source_rows", 0)) }}</strong><small>Across the 12 BTS months</small></div>
+  <div class="model-fact"><span>ELIGIBLE FLIGHTS</span><strong>{{ "{:,}".format(r.get("eligible_rows", 0)) }}</strong><small>Cancelled and invalid rows excluded</small></div>
+  <div class="model-fact"><span>FINAL REFIT SAMPLE</span><strong>{{ "{:,}".format(r.get("train_rows", 0)) }}</strong><small>Up to {{ "{:,}".format(r.get("sample_per_month", 0)) }} per month / seed {{ r.get("random_seed", 0) }}</small></div>
+</section>
+
+<section class="model-block split-block">
+  <div class="model-block-title"><p class="section-index">01 / TEMPORAL SPLIT</p><h3>Validation first, holdout last</h3></div>
+  <div class="split-content">
+    <div class="split-step"><span>TRAIN / CANDIDATE FIT</span><strong>{{ "{:,}".format(r.get("train_sample_rows", 0)) }}</strong><small>{{ r.get("train_period", "Unavailable") }} / sampled, uncancelled flights</small></div>
+    <div class="split-step validation-step"><span>MODEL / THRESHOLD CHOICE</span><strong>{{ "{:,}".format(r.get("validation_rows", 0)) }}</strong><small>{{ r.get("validation_period", "Unavailable") }} / every eligible flight</small></div>
+    <div class="split-step test-step"><span>ONE-TIME HOLDOUT</span><strong>{{ "{:,}".format(r.get("test_rows", 0)) }}</strong><small>{{ r.get("test_period", "Unavailable") }} / every eligible flight</small></div>
+  </div>
+  <p class="metric-note">After holdout evaluation, the selected estimator was refit on the fixed-seed samples from all 12 months.</p>
+</section>
+
+<section class="model-block evaluation-block">
+  <div class="model-block-title"><p class="section-index">02 / SELECTED MODEL HOLDOUT</p><h3>September–October test metrics</h3></div>
+  {% set metrics = r.get("metrics", {}) %}
+  <div class="metrics-table">
+    <div><span>ROC AUC</span><strong>{{ "%.4f"|format(metrics.get("roc_auc", 0)) }}</strong></div>
+    <div><span>Brier score</span><strong>{{ "%.4f"|format(metrics.get("brier_score", 0)) }}</strong></div>
+    <div><span>Precision</span><strong>{{ "%.2f"|format(metrics.get("precision", 0) * 100) }}%</strong></div>
+    <div><span>Recall</span><strong>{{ "%.2f"|format(metrics.get("recall", 0) * 100) }}%</strong></div>
+    <div><span>F1 score</span><strong>{{ "%.2f"|format(metrics.get("f1", 0) * 100) }}%</strong></div>
+    <div><span>Validation threshold</span><strong>{{ "%.3f"|format(r.get("decision_threshold", 0)) }}</strong></div>
+  </div>
+  <p class="metric-note">Decision threshold maximizes F1 on validation data. Of the two classifiers, the selected estimator minimizes validation Brier score; ROC AUC breaks ties. The historical average is a benchmark.</p>
+</section>
+
+<section class="model-block comparison-block">
+  <div class="model-block-title"><p class="section-index">03 / BASELINE COMPARISON</p><h3>Historical average, logistic regression and gradient boosting</h3></div>
+  <div class="table-scroll">
+    <table class="model-data-table">
+      <thead><tr><th>Estimator</th><th>Validation AUC</th><th>Validation Brier</th><th>Test AUC</th><th>Test Brier</th><th>Test precision</th><th>Test recall</th></tr></thead>
+      <tbody>
+        {% for item in model_comparison %}
+        <tr{% if item.name|lower|replace(" ", "_") == r.get("model", {}).get("selected_candidate") %} class="selected-model"{% endif %}>
+          <th scope="row">{{ item.name }}</th>
+          <td>{{ "%.4f"|format(item.validation.get("roc_auc", 0)) }}</td>
+          <td>{{ "%.4f"|format(item.validation.get("brier_score", 0)) }}</td>
+          <td>{{ "%.4f"|format(item.test.get("roc_auc", 0)) }}</td>
+          <td>{{ "%.4f"|format(item.test.get("brier_score", 0)) }}</td>
+          <td>{{ "%.2f"|format(item.test.get("precision", 0) * 100) }}%</td>
+          <td>{{ "%.2f"|format(item.test.get("recall", 0) * 100) }}%</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="metric-note">The historical average uses training months only, grouped by route, airline and hour with smoothing. No September–October data informed selection or thresholds.</p>
+</section>
+
+<div class="model-two-column">
+  <section class="model-block risk-block">
+    <div class="model-block-title"><p class="section-index">04 / VALIDATION RISK LEVELS</p><h3>Rates observed in July–August</h3></div>
+    {% for name, item in risk_levels.items() %}
+    <div class="unavailable-item"><strong>{{ name }} / {{ "%.2f"|format(item.delay_rate * 100) if item.delay_rate is not none else "N/A" }}%</strong><p>{{ "{:,}".format(item.flights) }} flights in this validation probability band.</p></div>
+    {% endfor %}
+    <p class="feature-note">Cutoffs: Low &lt; {{ "%.3f"|format(r.get("risk_thresholds", {}).get("low_max_probability", 0)) }}, Medium &lt; {{ "%.3f"|format(r.get("risk_thresholds", {}).get("medium_max_probability", 0)) }}, otherwise High.</p>
+  </section>
+  <section class="model-block features-block">
+    <div class="model-block-title"><p class="section-index">05 / PERMUTATION IMPORTANCE</p><h3>Validation-set model signal</h3></div>
+    <p class="feature-note">Decrease in validation ROC AUC after shuffling a feature on {{ "{:,}".format(r.get("feature_importance_sample_rows", 0)) }} validation flights. Descriptive, not causal or flight-specific.</p>
+    {% set max_importance = feature_importance[0].importance if feature_importance else 1 %}
+    <div class="feature-ranking">
+      {% for item in feature_importance %}
+      <div class="feature-row">
+        <span>{{ item.name.replace("_", " ") }}</span>
+        <div class="feature-track"><i style="width: {{ (item.importance / max_importance * 100)|round(1) if max_importance > 0 else 0 }}%"></i></div>
+        <strong>{{ "%.4f"|format(item.importance) }}</strong>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+</div>
+
+<section class="model-block bands-block">
+  <div class="model-block-title"><p class="section-index">06 / PROBABILITY CALIBRATION</p><h3>Predicted versus observed test delay rates</h3></div>
+  <div class="table-scroll">
+    <table class="model-data-table">
+      <thead><tr><th>Probability decile</th><th>Flights</th><th>Mean predicted rate</th><th>Observed delay rate</th></tr></thead>
+      <tbody>
+        {% for band in test_bands %}
+        <tr><th scope="row">{{ band.band }}</th><td>{{ "{:,}".format(band.flights) }}</td><td>{{ "%.2f"|format(band.predicted_rate * 100) }}%</td><td>{{ "%.2f"|format(band.actual_rate * 100) }}%</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="model-block limitations-block">
+  <div class="model-block-title"><p class="section-index">07 / INPUTS AND LIMITATIONS</p><h3>Read the estimate in context</h3></div>
+  <div class="limitations-grid">
+    <p>Predicts departure delay of at least 15 minutes. Cancelled flights are excluded from training and evaluation.</p>
+    <p>Inputs: airline, origin, destination, scheduled hour and minute, weekday, month and great-circle distance.</p>
+    <p>Live weather and traffic are display-only. Neither is passed to the model.</p>
+    <p>Distance uses OurAirports coordinates; {{ r.get("distance", {}).get("median_imputed_rows", 0) }} rows required distance imputation. Unmatched codes: {{ r.get("distance", {}).get("unmatched_airport_codes", [])|join(", ") or "none" }}.</p>
+  </div>
+  <details class="feature-details">
+    <summary>Show all model input fields</summary>
+    <ul>{% for feature in r.get("model", {}).get("features", []) %}<li>{{ feature.replace("_", " ") }}</li>{% endfor %}</ul>
+  </details>
+</section>
+{% endblock %}
