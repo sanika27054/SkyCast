@@ -1,5 +1,7 @@
 # SkyCast - U.S. Flight Delay Intelligence
 
+[**Open the live SkyCast app**](https://skycast-h47g.onrender.com)
+
 SkyCast explores U.S. flight delay history and estimates the chance that a
 scheduled departure will be delayed by 15 minutes or more. It combines a
 schedule-only prediction model with historical airport and airline analysis.
